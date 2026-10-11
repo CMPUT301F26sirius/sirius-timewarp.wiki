@@ -1,0 +1,26 @@
+Welcome to the Timewarp wiki!
+
+This repository hosts and documents the campsite reservation application we are developing.
+
+[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+
+## Team Members
+| Name  | Github Username |
+| :------------- | :------------- |
+| Eric Foster | efoster-ua  |
+| Graeme Aniskowicz  | ganiskowicz  |
+| Vladislav Marchenko | vmarchen228  |
+| Muhammad Shahid  | Muhammd7737  |
+| Hammad Zubair | Hammad-Zubair10 |
+| Robert Polishchuk  | rpolishchuk3  |
+
+## Meetings
+- Meeting 1
+
+## Project Deliverables
+- Part 1
+  - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)
+- Part 2
+  - Product Backlog
+  - User Interface Mockups and Storyboard Sequences
+  - Object-Oriented Analysis (CRC Cards)
