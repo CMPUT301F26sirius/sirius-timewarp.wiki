@@ -15,7 +15,7 @@ This repository hosts and documents the campsite reservation application we are 
 | Robert Polishchuk  | rpolishchuk3  |
 
 ## Meetings
-- Meeting 1
+- [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
 
 ## Project Deliverables
 - Part 1
