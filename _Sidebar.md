@@ -1,11 +1,29 @@
-* [Home](Home)
-* [Rules](Rules)
-* Meetings
-  * [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
-* Project Deliverables
-  * Part 1
-    * [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)
-  * Part 2
-    * [Product Backlog](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Product-Backlog)
-    * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
-    * [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Object%E2%80%90Oriented-Analysis-(CRC-Cards))
+- [Home](Home)
+- [Rules](Rules)
+- Meetings
+  - [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
+- Sprints
+  - [Sprint 1 - October #-#, 2026]()
+- Project Deliverables
+  - Part 1
+    - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)
+  - Part 2
+    - [Product Backlog](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Product-Backlog)
+    - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
+    - [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Object%E2%80%90Oriented-Analysis-(CRC-Cards))
+  - Part 2
+    - [Product Backlog]()
+    - [User Interface Mockups and Storyboard Sequences]()
+    - [Object-Oriented Analysis (CRC Cards)]()
+  - Part 3
+    - [Updated Product Backlog]()
+    - [Updated User Interface Mockups and Storyboard Sequences)]()
+    - [Object-Oriented Design (UML Diagram)]()
+    - [Addressing Feedback]()
+    - [Sprint Planning and Reviews]()
+  - Part 4
+    - [Updated Product Backlog]()
+    - [Updated User Interface Mockups and Storyboard Sequences)]()
+    - [Updated Object-Oriented Design (UML Diagram)]()
+    - [Addressing Feedback]()
+    - [Sprint Planning and Reviews]()
