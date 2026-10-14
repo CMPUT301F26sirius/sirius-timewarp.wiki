@@ -7,23 +7,23 @@ To see a comprehensive view of deliverable and the status of user stories, view 
   <tr>
     <th width="16%">User Story Reference</th>
     <th width="47%">Partial User Story Description</th>
-    <th width="10%">Risk Level</th>
     <th width="10%">Story Points</th>
+    <th width="10%">Risk Level</th>
     <th width="17%">Release Target</th>
   </tr>
   <!-- Example -->
   <tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/7">Example</a></td>
     <td>"[Text Here]"</td>
-    <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Risk%20Level:%20Low" alt="Low"></td>
     <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Story%20Points:%201" alt="1"></td>
+    <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Risk%20Level:%20Low" alt="Low"></td>
     <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Release:%20Half-Way%20Checkpoint" alt="Half-Way Checkpoint"></img></td>
   </tr>
   <tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/#">US 01.01.01</a></td>
     <td>As an entrant, I want to search for campsites.</td>
-    <td>Medium</td>
     <td>4</td>
+    <td>Medium</td>
     <td>Half-Way Checkpoint</td>
   </tr>
   <tr>

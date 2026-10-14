@@ -1,6 +1,7 @@
 ## Object-Oriented Analysis (CRC Cards)
 Summary...
 
+<!-- Example Class -->
 <table>
   <tr>
     <th colspan="2">Example Class</th>
@@ -18,11 +19,11 @@ Summary...
       <td>Collaborator 2</td>
     </tr>
     <tr>
-      <td colspan="2">Responsibility 3</td>
+      <td>Responsibility 3</td>
       <td></td>
     </tr>
     <tr>
-      <td colspan="2">Responsibility 4</td>
+      <td>Responsibility 4</td>
       <td></td>
     </tr>
 </table>
