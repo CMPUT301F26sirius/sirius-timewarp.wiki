@@ -1,5 +1,8 @@
 ## Sprint 1 - October 12-18, 2026
 
+### User Story Delegation
+- Person: Description (US Reference) _(Estimated Time: # hours)_
+
 ### Questions For Meeting
 - How to auth user without password
 - What happens when a user deletes their account
