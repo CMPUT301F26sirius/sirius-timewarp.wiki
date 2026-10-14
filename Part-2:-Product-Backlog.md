@@ -12,13 +12,13 @@ To see a comprehensive view of deliverable and the status of user stories, view 
     <th width="17%">Release Target</th>
   </tr>
   <!-- Example -->
-  <tr>
+  <!-- <tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/7">Example</a></td>
     <td>"[Text Here]"</td>
     <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Story%20Points:%201" alt="1"></td>
     <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Risk%20Level:%20Low" alt="Low"></td>
     <td><img src="https://img.shields.io/github/labels/CMPUT301F26sirius/sirius-timewarp/Release:%20Half-Way%20Checkpoint" alt="Half-Way Checkpoint"></img></td>
-  </tr>
+  </tr> -->
   <tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8">US 01.01.01</a></td>
     <td>As an entrant, I want to search for campsites.</td>
