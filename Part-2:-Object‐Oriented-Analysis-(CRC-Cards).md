@@ -18,11 +18,11 @@ Summary...
       <td>Collaborator 2</td>
     </tr>
     <tr>
-      <td>Responsibility 3</td>
+      <td colspan="2">Responsibility 3</td>
       <td></td>
     </tr>
     <tr>
-      <td>Responsibility 4</td>
+      <td colspan="2">Responsibility 4</td>
       <td></td>
     </tr>
 </table>
