@@ -15,15 +15,15 @@
     - [Product Backlog]()
     - [User Interface Mockups and Storyboard Sequences]()
     - [Object-Oriented Analysis (CRC Cards)]()
-  - Part 3
-    - [Updated Product Backlog]()
-    - [Updated User Interface Mockups and Storyboard Sequences)]()
-    - [Object-Oriented Design (UML Diagram)]()
-    - [Addressing Feedback]()
-    - [Sprint Planning and Reviews]()
-  - Part 4
-    - [Updated Product Backlog]()
-    - [Updated User Interface Mockups and Storyboard Sequences)]()
-    - [Updated Object-Oriented Design (UML Diagram)]()
-    - [Addressing Feedback]()
-    - [Sprint Planning and Reviews]()
+  - ~~Part 3~~
+    - ~~[Updated Product Backlog]()~~
+    - ~~[Updated User Interface Mockups and Storyboard Sequences)]()~~
+    - ~~[Object-Oriented Design (UML Diagram)]()~~
+    - ~~[Addressing Feedback]()~~
+    - ~~[Sprint Planning and Reviews]()~~
+  - ~~Part 4~~
+    - ~~[Updated Product Backlog]()~~
+    - ~~[Updated User Interface Mockups and Storyboard Sequences)]()~~
+    - ~~[Updated Object-Oriented Design (UML Diagram)]()~~
+    - ~~[Addressing Feedback]()~~
+    - ~~[Sprint Planning and Reviews]()~~
