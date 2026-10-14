@@ -9,4 +9,4 @@
 - [x] Robert
 
 ### Takaways
-- Divide work by user story
+- Divide work by user story (Admin, Owner, and User)
