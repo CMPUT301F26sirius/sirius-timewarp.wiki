@@ -1,7 +1,7 @@
 ## Product Backlog
 This page contains all of the user stories sorted by Release Target (Earliest), Risk Level (Highest) then Story Points (Descending). Changes to requirments, risk, points and target will remain up to date in the linked issues. Major revisions will be will be available in subsequenct project deliverables.
 
-We assigned the Risk Level (High-Low) based on the likeliness of incompletion, and calculated the Story Points based on an average of our team members interpretation. We then debated and refined the Story Points and Risk Levels where appropriate. We also found consensus for the target release (Half-Way or Final). This asessment is not final, and we expect Story Points, Risk Level and Target Releases to change as the project progresses.
+We assigned the Risk Level (High-Low) based on the likeliness of incompletion, and calculated the Story Points based on an average of our team members interpretation (1-7). We then debated and refined the Story Points and Risk Levels where appropriate. We also found consensus for the target release (Half-Way or Final). This asessment is not final, and we expect Story Points, Risk Level and Target Releases to change as the project progresses.
 
 To see a comprehensive view of deliverable and the status of user stories, view our [project board](https://github.com/orgs/CMPUT301F26sirius/projects/1).
 
