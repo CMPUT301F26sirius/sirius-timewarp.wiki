@@ -8,7 +8,7 @@ To see a comprehensive view of deliverables and the status of user stories, view
 <table>
   <!-- Header -->
   <tr>
-    <th width="16%">User Story Reference</th>
+    <th width="16%">Reference ID</th>
     <th width="47%">Partial User Story Description</th>
     <th width="10%">Story Points</th>
     <th width="10%">Risk Level</th>
