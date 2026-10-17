@@ -11,19 +11,19 @@ Summary...
     <th>Collaborators</th>
   </tr>
     <tr>
-      <td>Responsibility 1</td>
-      <td>Collaborator 1</td>
-    </tr>
-    <tr>
-      <td>Responsibility 2</td>
-      <td>Collaborator 2</td>
-    </tr>
-    <tr>
-      <td>Responsibility 3</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Responsibility 4</td>
-      <td></td>
+      <td>
+        <ul>
+          <!-- Responsibilities -->
+          <li>Responsibility</li>
+          <li>Responsibility</li>
+          <li>Responsibility</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <!-- Responsibilities -->
+          <li>Collaborator</li>
+        </ul>
+      </td>
     </tr>
 </table>
