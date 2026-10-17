@@ -1,5 +1,7 @@
 ## Object-Oriented Analysis (CRC Cards)
-Summary...
+This page contains all of the CRC Cards for the Part 2 Object-Oriented Analysis deliverable. We focus on the most important anticipated classes, their responsibilities, and collaborators.
+
+### Cards
 
 <!-- Example Class -->
 <table>
