@@ -65,11 +65,22 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>View Campsite</li>
+    <li>View and Join Lottery</li>
+    <li>Make/View/Have Reservations</li>
+    <li>Join waiting list</li>
+    <li>Receive Notifications</li>
+    <li>Receive Messages</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
+    <li>Campsite</li>
+    <li>Lottery</li>
+    <li>Reservation</li>
+    <li>Waiting List</li>
+    <li>Notification</li>
+    <li>Messages</li>
   </ul></td></tr>
 </table>
 
