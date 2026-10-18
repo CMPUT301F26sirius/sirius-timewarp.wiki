@@ -3,29 +3,313 @@ This page contains all of the CRC Cards for the Part 2 Object-Oriented Analysis 
 
 ### Cards
 
+<!-- Notes
+
+Nouns: Campsite (In registration or booking period), Lottery (Can have multiple campsites), User
+
+ -->
+
+<!-- 
+
+Nouns: 
+
+ -->
+
 <!-- Example Class -->
+<!-- <table>
+  <tr><th colspan="2">Example Class</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <li>Responsibility</li>
+    <li>Responsibility</li>
+    <li>Responsibility</li>
+  </ul></td>
+  <td><ul>
+    <li>Collaborator</li>
+  </ul></td></tr>
+</table> -->
+
+<!-- User -->
 <table>
-  <tr>
-    <th colspan="2">Example Class</th>
-  </tr>
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-    <tr>
-      <td>
-        <ul>
-          <!-- Responsibilities -->
-          <li>Responsibility</li>
-          <li>Responsibility</li>
-          <li>Responsibility</li>
-        </ul>
-      </td>
-      <td>
-        <ul>
-          <!-- Responsibilities -->
-          <li>Collaborator</li>
-        </ul>
-      </td>
-    </tr>
+  <tr><th colspan="2">User</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Profile -->
+<table>
+  <tr><th colspan="2">Profile</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li>User</li>
+  </ul></td></tr>
+</table>
+
+<!-- Entrant -->
+<table>
+  <tr><th colspan="2">Entrant</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li>User</li>
+  </ul></td></tr>
+</table>
+
+<!-- CampsiteOwner -->
+<table>
+  <tr><th colspan="2">CampsiteOwner</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li>User</li>
+  </ul></td></tr>
+</table>
+
+<!-- Administrator -->
+<table>
+  <tr><th colspan="2">Administrator</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li>User</li>
+  </ul></td></tr>
+</table>
+
+<!-- Campsite -->
+<table>
+  <tr><th colspan="2">Campsite</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Rating -->
+<table>
+  <tr><th colspan="2">Rating</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Image -->
+<table>
+  <tr><th colspan="2">Image</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Location -->
+<table>
+  <tr><th colspan="2">Location</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- QRCode -->
+<table>
+  <tr><th colspan="2">QRCode</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Reservation -->
+<table>
+  <tr><th colspan="2">Reservation</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Lottery -->
+<table>
+  <tr><th colspan="2">Lottery</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- WaitingList -->
+<table>
+  <tr><th colspan="2">WaitingList</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- System -->
+<table>
+  <tr><th colspan="2">System</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Notification -->
+<table>
+  <tr><th colspan="2">Notification</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- Message -->
+<table>
+  <tr><th colspan="2">Message</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+
+
+
+
+
+<!-- PoolingSystem -->
+<table>
+  <tr><th colspan="2">PoolingSystem</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- AvailabilitySchedule -->
+<table>
+  <tr><th colspan="2">AvailabilitySchedule</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- QRCodeService -->
+<table>
+  <tr><th colspan="2">QRCodeService</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
+</table>
+
+<!-- FirebaseService -->
+<table>
+  <tr><th colspan="2">FirebaseService</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li> </li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li> </li>
+  </ul></td></tr>
 </table>
