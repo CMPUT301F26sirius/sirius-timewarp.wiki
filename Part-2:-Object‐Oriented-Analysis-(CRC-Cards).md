@@ -90,11 +90,24 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Create and Manage Campsites</li>
+    <li>Upload and Manage Images of Campsites</li>
+    <li>View and Manage Reservations</li>
+    <li>Create, Edit, and Manage Lotteries/li>
+    <li>View and Manage Wait Lists</li>
+    <li>Send Notifications</li>
+    <li>Send Messages</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
+    <li>Campsite</li>
+    <li>Image</li>
+    <li>Reservation</li>
+    <li>Lottery</li>
+    <li>Waiting List</li>
+    <li>Notification</li>
+    <li>Message</li>
   </ul></td></tr>
 </table>
 
