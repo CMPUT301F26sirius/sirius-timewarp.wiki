@@ -49,7 +49,9 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Hold user's details: name, phone number, email </li>
+    <li>Be edited/updated by the user </li>
+    <li>Personal details be removed when profile deleted by the user </li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
