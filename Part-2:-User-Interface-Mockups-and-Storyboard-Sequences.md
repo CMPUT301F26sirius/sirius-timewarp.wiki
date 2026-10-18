@@ -4,6 +4,8 @@ This page contains User Interface Mockups and Storyboard Sequences. To minimize 
 This minimizes the UI burden by allowing us to reuse critical components across user types. We don't want to program a bespoke interface for each type of user, we want to abstraction similar flows.
 
 ### User Interface Mockups
+https://www.figma.com/design/KcvpexQxOoZ5VjkWAE2AwZ/Untitled?node-id=1-2725&t=mGUrvYGzanTJJoLB-1
+
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements.
 
 `Within the diagrams, reference the relevant requirements (US ##.##.##). Convincingly show all the requirements are covered.`
