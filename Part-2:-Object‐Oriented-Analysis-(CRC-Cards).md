@@ -322,11 +322,16 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Generate QR Codes</li>
+    <li>Automatically draw winners after registration period</li>
+    <li>Automatically send notifications to winners</li>
+    <li>(Likely much more automation, this one is likely to grow)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>QRCodeService</li>
+    <li>Lottery</li>
+    <li>Notifications</li>
   </ul></td></tr>
 </table>
 
