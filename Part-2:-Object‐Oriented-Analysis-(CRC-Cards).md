@@ -287,9 +287,12 @@ Nouns:
     <li>Allows people to join through the associated WaitingList</li>
     <li>Sends notifications to individuals when they win or lose</li>
     <li>Prompts winners to make resevations</li>
+    <li>Keeps track of winners who have been drawn</li>
+    <li>Bares a name, description, list of campsites, booking period,<br>waitlist capacity, winner count and registration period</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
+    <li>Entrant</li>
     <li>WaitingList</li>
     <li>Reservation</li>
   </ul></td></tr>
