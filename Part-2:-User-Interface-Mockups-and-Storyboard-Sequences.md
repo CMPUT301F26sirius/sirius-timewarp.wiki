@@ -3,7 +3,7 @@ This page contains User Interface Mockups and Storyboard Sequences. To minimize 
 
 This minimizes the UI burden by allowing us to reuse critical components across user types. We don't want to program a bespoke interface for each type of user, we want to abstraction similar flows.
 
-### User Interface Planning
+### Initial Planning
 
 Each element below is a major screen/component. They may have additional elements, and states, but represent a high level view. Just because there is one "Screen" listed, does not mean that each of these below requires a single UI mock up. It may require multiple to demonstrate the user flows.
 
@@ -342,34 +342,31 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
     - Requirements
         - Screen/pop up to display app policy
 
-### Some Of The Proposed Layout
+### Proposed Layout
 
-- -> All: Search//Filter/Browse Campsites
+- -> Search//Filter/Browse Campsites
     - -> Options: All Campsites, My Campsites (If Campsite Owner)
 
-- -> All: Search//Filter/Browse Lotteries
+- -> Search//Filter/Browse Lotteries
     - -> Options: All Lotteries, My Lotteries (If Campsite Owner)
 
-- -> All: Detailed Campsite Screen
+- -> Detailed Campsite Screen
     - -> Options: Mange Campsite & Lotteries (If Campsite Owner/Administrator)
     - -> Reservations List Also Displayed Here For This Particular Campsite (If Campsite Owner/Administrator)
     - -> Lotteries List Also Displayed Here For This Particular Campsite
 
-- -> All: All: Detailed Lottery Screen
+- -> Detailed Lottery Screen
     - -> Options: Manage Lottery (If Campsite Owner/Administrator)
 
-- -> All: Reservations List Screen
+- -> Reservations List Screen
     - -> Options: My Reservations, Reservations With Me (If Campsite Owner), All Reservations (If Administrator)
     - -> Split Up By: Active, Past, Cancelled, Confirmed, Pending
 
-- -> All: Lotteries List Screen
+- -> Lotteries List Screen
     - -> Options: Entered Lotteries, All Lotteries, My Lotteries (If Campsite Owner)
     - -> Split Up By: Waitlisted, Won
 
-- -> All: Notifications
-    - -> Options: My Notifications, Sent Notifications (If Campsite Owner), All Notifications (If Administrator)
-
-- -> All: Notifications
+- -> Notifications
     - -> Options: My Notifications, Sent Notifications (If Campsite Owner), All Notifications (If Administrator)
 
 ### User Interface Mockups
