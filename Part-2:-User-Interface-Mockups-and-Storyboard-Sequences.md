@@ -17,7 +17,7 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
         - [x] Can have optional fields to fill out user profile information, but could also be filled out later in the profile. "Skip" button. 
         - [x] Small text to link to app policy 
 
-- [ ] **All: Home Screen**
+- [x] **All: Home Screen**
     - Requirements
         - [x] Browse
         - [x] Reservations
