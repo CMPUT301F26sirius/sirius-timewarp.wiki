@@ -131,11 +131,24 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Maintain information about a campsite: name, description,<br>
+        image, max occupancy, price, tags, rules, cancellation policy</li>
+    <li>Hold its owner</li>
+    <li>Hold its location</li>
+    <li>Hold its availability</li>
+    <li>Hold its rating</li>
+    <li>Hold its reservations</li>
+    <li>Hold its QR code</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>CampsiteOwner</li>
+    <li>Location</li>
+    <li>Image</li>
+    <li>AvailabilitySchedule</li>
+    <li>Rating</li>
+    <li>Reservation</li>
+    <li>QRCode</li>
   </ul></td></tr>
 </table>
 
@@ -145,11 +158,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Maintain the score given (1-5 stars)</li>
+    <li>Hold entrant who gave it</li>
+    <li>Hold which campsite it is for</li>
+    <li>Make sure the entrant had a past reservation at the campsite</li>
+    <li>Allow the score to be updated (one rating per entrant per campsite)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Entrant</li>
+    <li>Campsite</li>
+    <li>Reservation</li>
   </ul></td></tr>
 </table>
 
@@ -159,11 +178,15 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Maintain the image data</li>
+    <li>Hold who uploaded it</li>
+    <li>Hold what it belongs to (e.g. campsite promo or profile image)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>User</li>
+    <li>Campsite</li>
+    <li>Profile</li>
   </ul></td></tr>
 </table>
 
