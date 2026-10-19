@@ -414,11 +414,16 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Generate non-promotional QR Code</li>
+    <li>Generate promotional QR Code</li>
+    <li>Save QR to Firebase</li>
+    <li>Deeplink in app to campsite</li>
+    <li>Apply Promotion</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>FirebaseService</li>
+    <li>Campsite</li>
   </ul></td></tr>
 </table>
 
