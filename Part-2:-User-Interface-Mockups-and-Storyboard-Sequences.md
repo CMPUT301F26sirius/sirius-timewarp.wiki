@@ -13,9 +13,9 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
         - US 01.09.01 - "As an entrant, I want to be identified by my device, so that I do not have to use a username and password."
         - US 01.11.01 - "As an entrant, I want to see the app policy and guidelines."
     - Requirements
-        - [ ] If user is not registered by device ID, allow them to select between entrant, admin and campsite owner. They should not have to enter anything else
-        - [ ] Can have optional feilds to fill out user profile information, but could also be filled out later in the profile. "Skip" button. 
-        - [ ] Small text to link to app policy 
+        - [x] If user is not registered by device ID, allow them to select between entrant, admin and campsite owner. They should not have to enter anything else
+        - [ ] Can have optional fields to fill out user profile information, but could also be filled out later in the profile. "Skip" button. 
+        - [x] Small text to link to app policy 
 
 - [ ] **All: Home Screen**
     - Requirements
