@@ -324,18 +324,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Recieve Message from CampsiteOwner</li>
+    <li>Send Message to Entrant(s)</li>
+    <li>Save Message contents and details to Firebase</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Entrant</li>
+    <li>CampsiteOwner</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
-
-
-
-
-
 
 <!-- PoolingSystem -->
 <table>
