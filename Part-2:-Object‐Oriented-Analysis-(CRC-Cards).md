@@ -39,7 +39,8 @@ Nouns:
     <li>Have different privileges depending on role </li>
     <li>Identified by device Id only </li>
     <li>Opt out of notifications </li>
-    <li>Can delete their profile </li>
+    <li>Can delete their profile</li>
+    <li>Can upload a profile picture for their profile</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -99,7 +100,7 @@ Nouns:
     <!-- Responsibilities -->
     <li>Create and Manage Campsites</li>
     <li>Upload and Manage Images of Campsites</li>
-    <li>View and Manage Reservations</li>
+    <li>View and Manage Active and Past Reservations</li>
     <li>Create, Edit, and Manage Lotteries/li>
     <li>View and Manage Wait Lists</li>
     <li>Send Notifications</li>
@@ -239,7 +240,6 @@ Nouns:
     <li>Generate unique code for each Campsite </li>
     <li>Scan to join lottery </li>
     <li>Scan to see the Campsite details </li>
-    <li> </li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -254,18 +254,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> Get user information </li>
-    <li> Get campsite information </li>
-    <li> Get dates booked </li>
-    <li> Collect all of this data into one reservation </li>
-
+    <li>Store a reference to the reserving user</li>
+    <li>Stores the users selected/booked dates</li>
+    <li>Stores a reference to the reserved campsite</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> User </li>
-    <li> Campsite </li>
-    <li> Notification </li>
-
+    <!-- Collaborators -->
+    <li>Entrant</li>
+    <li>User</li>
+    <li>Campsite</li>
+    <li>Notification</li>
   </ul></td></tr>
 </table>
 
