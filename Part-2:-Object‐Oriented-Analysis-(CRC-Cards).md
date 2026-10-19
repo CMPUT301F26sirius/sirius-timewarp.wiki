@@ -7,6 +7,9 @@ This page contains all of the CRC Cards for the Part 2 Object-Oriented Analysis 
 
 Nouns: Campsite (In registration or booking period), Lottery (Can have multiple campsites), User
 
+Campsites need to show associated lotteries
+Reservations are tied back to the lottery
+
  -->
 
 <!-- 
@@ -58,9 +61,9 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li>Hold user's details: name, phone number, email </li>
+    <li>Hold entrant/user's details: name, phone number, email, etc</li>
     <li>Be edited/updated by the user </li>
-    <li>Personal details be removed when profile deleted by the user </li>
+    <li>Personal details be removed when profile deleted by the user</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -75,12 +78,18 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li>View Campsite</li>
+    <li>Declares their interest in reserving a campsite on behalf<br>of a group</li>
+    <li>View/Search/Filter for Campsites</li>
+    <li>View Campsite details</li>
     <li>View and Join Lottery</li>
-    <li>Make/View/Have Reservations</li>
-    <li>Join waiting list</li>
-    <li>Receive Notifications</li>
+    <li>Make/View/Have Past and Present Reservations</li>
+    <li>Manage Reservations (Accept, Decline, Select Dates, etc)</li>
+    <li>Join/Leave a Lottery Waiting List</li>
+    <li>Receive Notifications On Important Events</li>
     <li>Receive Messages</li>
+    <li>Rate Campsites</li>
+    <li>Agree to app policy and guidelines</li>
+    <li>Select notification settings</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -100,13 +109,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
+    <li>Person or organization that creates and manages<br>campsite listings</li>
     <li>Create and Manage Campsites</li>
     <li>Upload and Manage Images of Campsites</li>
-    <li>View and Manage Active and Past Reservations</li>
-    <li>Create, Edit, and Manage Lotteries/li>
+    <li>View and Manage Active, Past & Cancelled Reservations</li>
+    <li>Create, Edit, and Manage Lotteries with any number<br>of campsites</li>
     <li>View and Manage Wait Lists</li>
-    <li>Send Notifications</li>
+    <li>View and Manage Campsites</li>
+    <li>Manage Promotions (QR Codes, etc)</li>
+    <li>Send & View Past Notifications</li>
     <li>Send Messages</li>
+    <li>Provide site Rules that Users agree to</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -127,14 +140,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
+    <li>Administers and moderates the application infrastructure</li>
     <li>Act as Entrant</li>
     <li>Act as Campsite Owner</li>
-    <li>Ban offending users</li>
-    <li>Remove offending campsites</li>
+    <li>Ban offending user/remove profiles</li>
+    <li>Remove offending campsites/campsite owners</li>
+    <li>Remove offending images</li>
     <li>Browse Campsites</li>
     <li>Browse Profiles</li>
     <li>Review Notifications</li>
     <li>Review Messages</li>
+    <li>Review Images</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
