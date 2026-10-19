@@ -385,11 +385,16 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li> Grab information of the specific campsite and which days are selectable</li>
+    <li> Show a calendar of the available dates</li>
+    <li> Remove dates from availability of the campsite once a winner books them</li>
+
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li> Reservation </li>
+    <li> Campsite </li>
+    <li> Lottery </li>
   </ul></td></tr>
 </table>
 
