@@ -110,18 +110,31 @@ Nouns:
     <li>Message</li>
   </ul></td></tr>
 </table>
-
 <!-- Administrator -->
 <table>
   <tr><th colspan="2">Administrator</th></tr>
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Act as Entrant</li>
+    <li>Act as Campsite Owner</li>
+    <li>Ban offending users</li>
+    <li>Remove offending campsites</li>
+    <li>Browse Campsites</li>
+    <li>Browse Profiles</li>
+    <li>Review Notifications</li>
+    <li>Review Messages</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
+    <li>Entrant</li>
+    <li>CampsiteOwner</li>
+    <li>Campsite</li>
+    <li>Rating</li>
+    <li>Image</li>
+    <li>Notifications</li>
+    <li>Messages</li>
   </ul></td></tr>
 </table>
 
