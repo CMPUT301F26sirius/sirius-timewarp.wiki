@@ -282,11 +282,15 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Contain list of Entrants on WaitingList</li>
+    <li>Pull Entrants from Waitlist when Lottery Drawn</li>
+    <li>Pull Entrants from Waitlist when winner rejects/reservation cancelled</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Entrant</li>
+    <li>Lottery</li>
+    <li>Reservation</li>
   </ul></td></tr>
 </table>
 
