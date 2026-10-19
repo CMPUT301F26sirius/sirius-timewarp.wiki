@@ -9,7 +9,7 @@ Each element below is a major screen/component. They may have additional element
 
 US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.") is implicit.
 
-- **All: Landing Page**
+- [] **All: Landing Page**
     - User Stories
         - US 01.09.01 - "As an entrant, I want to be identified by my device, so that I do not have to use a username and password."
         - US 01.11.01 - "As an entrant, I want to see the app policy and guidelines."
