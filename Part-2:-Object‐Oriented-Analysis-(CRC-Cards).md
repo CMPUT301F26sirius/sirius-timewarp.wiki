@@ -257,7 +257,8 @@ Nouns:
     <li>Store a reference to the reserving user</li>
     <li>Stores the users selected/booked dates</li>
     <li>Stores a reference to the reserved campsite</li>
-    <li>Contains all necessary information and the status of the resevation, cancelled, active or otherwise</li>    
+    <li>Contains all necessary information and the status of the reservation, cancelled, active or otherwise</li>
+    
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -320,11 +321,15 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li> Send cancelation notification to entrant </li>
+    <li> send reservation notification to entrant </li>
+    <li> Send arbitrary notification to desired User (waitlist members or entrant) </li>
+
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li> Reservation </li>
+
   </ul></td></tr>
 </table>
 
