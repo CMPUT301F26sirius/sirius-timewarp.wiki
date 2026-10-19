@@ -385,10 +385,31 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Store User Data</li>
+    <li>Store Campsite Data</li>
+    <li>Store Ratings</li>
+    <li>Store Images</li>
+    <li>Store QRCodes (this may not be necessary?)</li>
+    <li>Store Reservations</li>
+    <li>Store Lotteries</li>
+    <li>Store Waiting Lists</li>
+    <li>Store Notification Log</li>
+    <li>Store Messages</li>
+    <li>Store Availability Schedules</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>User</li>
+    <li>Campsite</li>
+    <li>Rating</li>
+    <li>Image</li>
+    <li>Location</li>
+    <li>QRCode</li>
+    <li>Reservation</li>
+    <li>Lottery</li>
+    <li>WaitingList</li>
+    <li>Notification</li>
+    <li>Message</li>
+    <li>AvailabilitySchedule</li>
   </ul></td></tr>
 </table>
