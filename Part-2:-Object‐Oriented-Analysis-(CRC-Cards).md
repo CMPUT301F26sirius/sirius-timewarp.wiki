@@ -48,6 +48,7 @@ Nouns:
     <li>Entrant</li>
     <li>Campsite Owner</li>
     <li>Administrator</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -64,6 +65,7 @@ Nouns:
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -118,6 +120,7 @@ Nouns:
     <li>Message</li>
   </ul></td></tr>
 </table>
+
 <!-- Administrator -->
 <table>
   <tr><th colspan="2">Administrator</th></tr>
@@ -174,6 +177,7 @@ Nouns:
     <li>Reservation</li>
     <li>Lottery</li>
     <li>QRCode</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -212,6 +216,7 @@ Nouns:
     <li>User</li>
     <li>Campsite</li>
     <li>Profile</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -229,9 +234,9 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Campsite Owner </li>
-    <li>Campsite </li>
-    <li>Entrant </li>
+    <li>Campsite Owner</li>
+    <li>Campsite</li>
+    <li>Entrant</li>
   </ul></td></tr>
 </table>
 
@@ -247,8 +252,8 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Campsite </li>
-    <li>User </li>
+    <li>Campsite</li>
+    <li>User</li>
   </ul></td></tr>
 </table>
 
@@ -273,7 +278,7 @@ Nouns:
     <li>Notification</li>
     <li>Lottery</li>
     <li>AvailabilitySchedule</li>
-
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -297,6 +302,7 @@ Nouns:
     <li>Entrant</li>
     <li>WaitingList</li>
     <li>Reservation</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -315,6 +321,7 @@ Nouns:
     <li>Entrant</li>
     <li>Lottery</li>
     <li>Reservation</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -324,16 +331,21 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li>Generate QR Codes</li>
     <li>Automatically draw winners after registration period</li>
     <li>Automatically send notifications to winners</li>
+    <li>Automatically send resevation/booking invites to entrants</li>
+    <li>Ensures that next winner is selected if an entrant<br>declines or cancels</li>
+    <li>Generate QR Codes</li>
     <li>(Likely much more automation, this one is likely to grow)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li>QRCodeService</li>
+    <li>WaitList</li>
     <li>Lottery</li>
-    <li>Notifications</li>
+    <li>Entrant</li>
+    <li>Notification</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -343,17 +355,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> Build notification with CSV or not </li>
-    <li> Send cancelation notification to entrant </li>
-    <li> send reservation notification to entrant </li>
-    <li> Send arbitrary notification to desired User (waitlist members or entrant with reservation) </li>
+    <li>Build notification with CSV or not</li>
+    <li>Send cancelation notification to entrant</li>
+    <li>Send reservation notification to entrant</li>
+    <li>Send arbitrary notification to desired User (waitlist members or entrant with reservation)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> Reservation </li>
-    <li> CreateCSVFile </li>
-    <li> WaitingList </li>
-    <li> </li>
+    <li>Reservation</li>
+    <li>CreateCSVFile</li>
+    <li>WaitingList</li>
+    <li>FirebaseService</li>
   </ul></td></tr>
 </table>
 
@@ -375,20 +387,6 @@ Nouns:
   </ul></td></tr>
 </table>
 
-<!-- PoolingSystem -->
-<table>
-  <tr><th colspan="2">PoolingSystem</th></tr>
-  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
-  <tr><td><ul>
-    <!-- Responsibilities -->
-    <li> </li>
-  </ul></td>
-  <td><ul>
-    <!-- Collaborators -->
-    <li> </li>
-  </ul></td></tr>
-</table>
-
 <!-- AvailabilitySchedule -->
 <table>
   <tr><th colspan="2">AvailabilitySchedule</th></tr>
@@ -398,13 +396,12 @@ Nouns:
     <li> Grab information of the specific campsite and which days are selectable</li>
     <li> Show a calendar of the available dates</li>
     <li> Remove dates from availability of the campsite once a winner books them</li>
-
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> Reservation </li>
-    <li> Campsite </li>
-    <li> Lottery </li>
+    <li>Reservation</li>
+    <li>Campsite</li>
+    <li>Lottery</li>
   </ul></td></tr>
 </table>
 
