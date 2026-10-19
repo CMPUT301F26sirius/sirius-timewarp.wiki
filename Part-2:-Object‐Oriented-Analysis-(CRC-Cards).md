@@ -254,11 +254,18 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li> Get user information </li>
+    <li> Get campsite information </li>
+    <li> Get dates booked </li>
+    <li> Collect all of this data into one reservation </li>
+
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li> User </li>
+    <li> Campsite </li>
+    <li> Notification </li>
+
   </ul></td></tr>
 </table>
 
