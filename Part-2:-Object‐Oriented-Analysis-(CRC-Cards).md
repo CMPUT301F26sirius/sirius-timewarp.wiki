@@ -154,12 +154,15 @@ Nouns:
     <!-- Responsibilities -->
     <li>Maintain information about a campsite: name, description,<br>
         image, max occupancy, price, tags, rules, cancellation policy</li>
+    <li>Can be listed in a a lottery</li>
     <li>Hold its owner</li>
     <li>Hold its location</li>
     <li>Hold its availability</li>
     <li>Hold its rating</li>
     <li>Hold its reservations</li>
     <li>Hold its QR code</li>
+    <li>Holds name, details, occupancy, price, rules, cancellation policy</li>
+    <li>Can reference a promotional image</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -169,6 +172,7 @@ Nouns:
     <li>AvailabilitySchedule</li>
     <li>Rating</li>
     <li>Reservation</li>
+    <li>Lottery</li>
     <li>QRCode</li>
   </ul></td></tr>
 </table>
@@ -254,11 +258,12 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
+    <li>Can be accepted, declined and cancelled by the Entrant</li>
+    <li>May be associated with a lottery</li>
     <li>Store a reference to the reserving user</li>
     <li>Stores the users selected/booked dates</li>
     <li>Stores a reference to the reserved campsite</li>
-    <li>Contains all necessary information and the status of the reservation, cancelled, active or otherwise</li>
-    
+    <li>Contains all necessary information and the status of the resevation,<br> cancelled, active or otherwise</li>    
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -266,6 +271,7 @@ Nouns:
     <li>User</li>
     <li>Campsite</li>
     <li>Notification</li>
+    <li>Lottery</li>
   </ul></td></tr>
 </table>
 
@@ -275,11 +281,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Stores details about the lottery and its status (active, past)</li>
+    <li>Selects the users who should book</li>
+    <li>Can be joined from campsite details screen</li>
+    <li>Allows people to join through the associated WaitingList</li>
+    <li>Sends notifications to individuals when they win or lose</li>
+    <li>Prompts winners to make resevations</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>WaitingList</li>
+    <li>Reservation</li>
   </ul></td></tr>
 </table>
 
@@ -289,7 +301,7 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li>Contain list of Entrants on WaitingList</li>
+    <li>Contain list of Entrants who have entered a lottery</li>
     <li>Pull Entrants from Waitlist when Lottery Drawn</li>
     <li>Pull Entrants from Waitlist when winner rejects/reservation cancelled</li>
   </ul></td>
@@ -325,15 +337,13 @@ Nouns:
     <li> Send cancelation notification to entrant </li>
     <li> send reservation notification to entrant </li>
     <li> Send arbitrary notification to desired User (waitlist members or entrant with reservation) </li>
-
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li> Reservation </li>
     <li> CreateCSVFile </li>
     <li> WaitingList </li>
-
-
+    <li> </li>
   </ul></td></tr>
 </table>
 
