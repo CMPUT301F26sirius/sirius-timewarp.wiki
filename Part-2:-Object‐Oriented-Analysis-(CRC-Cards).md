@@ -379,6 +379,21 @@ Nouns:
   </ul></td></tr>
 </table>
 
+<!-- CreateCSVFile -->
+<table>
+  <tr><th colspan="2">CreateCSVFile</th></tr>
+  <tr><th>Responsibilities</th><th>Collaborators</th></tr>
+  <tr><td><ul>
+    <!-- Responsibilities -->
+    <li>Create a CSV file using Reservation</li>
+    <li>Support both reservation confirmation and cancellation</li>
+  </ul></td>
+  <td><ul>
+    <!-- Collaborators -->
+    <li>Reservation</li>
+  </ul></td></tr>
+</table>
+
 <!-- QRCodeService -->
 <table>
   <tr><th colspan="2">QRCodeService</th></tr>
