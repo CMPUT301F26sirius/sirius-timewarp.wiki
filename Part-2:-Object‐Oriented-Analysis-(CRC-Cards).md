@@ -272,6 +272,8 @@ Nouns:
     <li>Campsite</li>
     <li>Notification</li>
     <li>Lottery</li>
+    <li>AvailabilitySchedule</li>
+
   </ul></td></tr>
 </table>
 
