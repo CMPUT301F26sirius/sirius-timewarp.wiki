@@ -35,11 +35,18 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Have a role as Entrant, Campsite Owner, Administrator</li>
+    <li>Have different privileges depending on role </li>
+    <li>Identified by device Id only </li>
+    <li>Opt out of notifications </li>
+    <li>Can delete their profile </li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Profile</li>
+    <li>Entrant</li>
+    <li>Campsite Owner</li>
+    <li>Administrator</li>
   </ul></td></tr>
 </table>
 
@@ -117,11 +124,18 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Browse Profiles, Campsites </li>
+    <li>Remove Profiles, Campsites, Camptise Owners </li>
+    <li>Review all Notification logs and Message Logs </li>
+    <li>Act as Entrant or CampsiteOwner </li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
+    <li>Campsite </li>
+    <li>Profile </li>
+    <li>Notification </li>
+    <li> Messages </li>
   </ul></td></tr>
 </table>
 
@@ -173,11 +187,17 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li> </li>
+    <li>Have address/cordinates of a Campsite </li>
+    <li>Filter Campsite by location </li>
+    <li>Map for Entrants </li>
+    <li>Campsite Owner, Campsite,Entrant </li>
+
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Campsite Owner </li>
+    <li>Campsite </li>
+    <li>Entrant </li>
   </ul></td></tr>
 </table>
 
@@ -187,11 +207,15 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
+    <li>Generate unique code for each Campsite </li>
+    <li>Scan to join lottery </li>
+    <li>Scan to see the Campsite details </li>
     <li> </li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li> </li>
+    <li>Campsite </li>
+    <li>User </li>
   </ul></td></tr>
 </table>
 
