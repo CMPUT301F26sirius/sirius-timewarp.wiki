@@ -321,14 +321,18 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
+    <li> Build notification with CSV or not </li>
     <li> Send cancelation notification to entrant </li>
     <li> send reservation notification to entrant </li>
-    <li> Send arbitrary notification to desired User (waitlist members or entrant) </li>
+    <li> Send arbitrary notification to desired User (waitlist members or entrant with reservation) </li>
 
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
     <li> Reservation </li>
+    <li> CreateCSVFile </li>
+    <li> WaitingList </li>
+
 
   </ul></td></tr>
 </table>
