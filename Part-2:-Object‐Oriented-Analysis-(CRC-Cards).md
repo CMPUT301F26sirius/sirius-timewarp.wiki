@@ -257,9 +257,9 @@ Nouns:
     <li>Store a reference to the reserving user</li>
     <li>Stores the users selected/booked dates</li>
     <li>Stores a reference to the reserved campsite</li>
+    <li>Contains all necessary information and the status of the resevation, cancelled, active or otherwise</li>    
   </ul></td>
   <td><ul>
-    <!-- Collaborators -->
     <!-- Collaborators -->
     <li>Entrant</li>
     <li>User</li>
