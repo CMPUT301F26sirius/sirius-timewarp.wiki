@@ -8,13 +8,13 @@ This minimizes the UI burden by allowing us to reuse critical components across 
 Each element below is a major screen/component. They may have additional elements, and states, but represent a high level view. Just because there is one "Screen" listed, does not mean that each of these below requires a single UI mock up. It may require multiple to demonstrate the user flows.
 
 US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.") is implicit.
-- [ ] **All: Landing Page**
+- [x] **All: Landing Page**
     - User Stories
         - US 01.09.01 - "As an entrant, I want to be identified by my device, so that I do not have to use a username and password."
         - US 01.11.01 - "As an entrant, I want to see the app policy and guidelines."
     - Requirements
         - [x] If user is not registered by device ID, allow them to select between entrant, admin and campsite owner. They should not have to enter anything else
-        - [ ] Can have optional fields to fill out user profile information, but could also be filled out later in the profile. "Skip" button. 
+        - [x] Can have optional fields to fill out user profile information, but could also be filled out later in the profile. "Skip" button. 
         - [x] Small text to link to app policy 
 
 - [ ] **All: Home Screen**
