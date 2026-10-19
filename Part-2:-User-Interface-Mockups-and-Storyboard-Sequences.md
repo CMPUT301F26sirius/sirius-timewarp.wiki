@@ -19,10 +19,10 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
 
 - [ ] **All: Home Screen**
     - Requirements
-        - [ ] Browse
-        - [ ] Reservations
-        - [ ] Notifications
-        - [ ] Profile
+        - [x] Browse
+        - [x] Reservations
+        - [x] Notifications
+        - [x] Profile
 
 - [ ] **All: Search/Browse Screen**
     - User Stories
