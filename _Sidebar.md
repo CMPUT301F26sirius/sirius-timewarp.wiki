@@ -5,6 +5,7 @@
   - [Meeting 2 - October 15, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-2-%E2%80%90-October-15,-2026)
 - Sprints
   - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
+  - [Sprint 2 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-2-%E2%80%90-October-19%E2%80%9025,-2026)
 - Project Deliverables
   - Part 1
     - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)

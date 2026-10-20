@@ -372,6 +372,22 @@ To keep things simple, we omit confirmation dialogues, as these are reusable ele
 Diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implied, such as send message which would prompt a dialog box.
 
+<!--
+
+**Storyboard 1: User Signs Up, Enters Lottery, Wins Lottery and Makes Booking**
+
+Relevant user stories under each frame.
+
+**Storyboard 2: Admin Signs Up, Finds Violating Content, Goes To Remove Cotnent, Goes Back To Confirm It Is Gone**
+
+Relevant user stories under each frame.
+
+**Storyboard 3: Cmapsite Owner Signs Up, Skips FIlling In Information, Attempts To Register Camp, Must Fill Profile First**
+
+Relevant user stories under each frame.
+
+-->
+
 **Storyboard 1**
 
 **Storyboard 2**
