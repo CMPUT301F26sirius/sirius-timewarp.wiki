@@ -362,19 +362,35 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
 
 ### User Interface Mockups
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements.
-To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implied, such as send message which would prompt a dialog box.
+To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implicit, such as send message which would prompt a dialog box.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.pdf]]
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.jpg]]
-
-`Within the diagrams, reference the relevant requirements (US ##.##.##). Convincingly show all the requirements are covered.`
-`Should Reflect Each Level Of User`
 
 ### Storyboard Sequences
 Diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implied, such as send message which would prompt a dialog box.
 
+**Storyboard 1**
 
+**Storyboard 2**
 
-`Within the diagrams, reference the relevant requirements (US ##.##.##). Convincingly show all the requirements are covered.`
-`Should Reflect Each Level Of User`
+**Storyboard 3**
+
+**Storyboard 4**
+
+**Storyboard 5**
+
+**Storyboard 6**
+
+**Storyboard 7**
+
+**Storyboard 8**
+
+**Storyboard 9**
+
+**Storyboard 10**
+
+**Storyboard 11**
+
+**Storyboard 12**
