@@ -365,6 +365,7 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implicit, such as send message which would prompt a dialog box.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/mockup/final-mockup-flat.pdf]]
+
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/mockup/final-mockup-flat.jpg]]
 `The above files contain the most up to date descriptions and User Story references.`
 
@@ -399,21 +400,25 @@ Relevant user stories under each frame.
 **Storyboard 1: Entrant Make Reservation**
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story1-Entrant_Make_Reservation.pdf]]
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story1-Entrant_Make_Reservation.jpeg]]
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story1-Entrant_Make_Reservation.png]]
 
 **Storyboard 2: Entrant Manage & Cancel Reservation**
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story2-Entrant_Manage_and_Cancel_Reservation.pdf]]
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story2-Entrant_Manage_and_Cancel_Reservation.jpeg]]
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story2-Entrant_Manage_and_Cancel_Reservation.png]]
 
 **Storyboard 3: Entrant Browse & View Lottery Details**
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story3-Entrant_Browse_View_Details_Join_Lotteries_and_Wait_Lists.pdf]]
+
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story3-Entrant_Browse_View_Details_Join_Lotteries_and_Wait_Lists.png]]
 
 **Storyboard 4: Account Registration & Account Managment**
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_Setup+Management.pdf]]
+
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_SetupManagement.png]]
 
 **Storyboard 5**
