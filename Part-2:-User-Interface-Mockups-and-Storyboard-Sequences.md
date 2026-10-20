@@ -366,6 +366,7 @@ To keep things simple, we omit confirmation dialogues, as these are reusable ele
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.pdf]]
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.jpg]]
+`The above files contain the most up to date descriptions and User Story references.`
 
 ### Storyboard Sequences
 Diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
