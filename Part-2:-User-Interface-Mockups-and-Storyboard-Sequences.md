@@ -1,4 +1,4 @@
-![alt](url)## User Interface Mockups and Storyboard Sequences
+## User Interface Mockups and Storyboard Sequences
 This page contains User Interface Mockups and Storyboard Sequences. To minimize the UI burden, Entrants, Campsite Owners and Admins share a common app interface. When additional higher-level privileges and functionality is required, additional options are appended to existing user interface components (e.g. additional special tabs for admins, drop downs to edit campsite from its public screen, etc). i.e. Every user can perform the same low privilege level tasks such as searching for campsites, viewing your own profile, scanning QR codes, entering lotteries etc. Managing these structures is an extension of the "base" app.
 
 This minimizes the UI burden by allowing us to reuse critical components across user types. We don't want to program a bespoke interface for each type of user, we want to abstraction similar flows.
@@ -371,7 +371,10 @@ To keep things simple, we omit confirmation dialogues, as these are reusable ele
 
 ### Storyboard Sequences
 Diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
+
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implied, such as send message which would prompt a dialog box.
+
+The list of story boards bellow is not exhastive, but includes the most important interactions outlined in the project description. More specific user flows can be inferred from the user interface mock ups, which inslude the relevant user stories and description.
 
 <!--
 
@@ -421,11 +424,11 @@ Relevant user stories under each frame.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_SetupManagement.png]]
 
-**Storyboard 5**
+**Storyboard 5: Owner Browse, Create Campsites and Start Lotteries**
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner browse and lottery.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner-browse-and-lottery.pdf]]
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner browse and lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner-browse-and-lottery.png]]
 
 **Storyboard 6: Owner's Reservations Management and Alerts**
 
@@ -433,7 +436,11 @@ Relevant user stories under each frame.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story6-Owner manage reservations and alerts.png]]
 
-**Storyboard 7**
+**Storyboard 7: Entrant Browse Alerts (Messages & Notifications)**
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story7-entrant-alerts.pdf]]
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story7-entrant-alerts.png]]
 
 **Storyboard 8**
 
@@ -444,8 +451,6 @@ Relevant user stories under each frame.
 **Storyboard 11**
 
 **Storyboard 12**
-
-
 
 ### AI Citation
 
