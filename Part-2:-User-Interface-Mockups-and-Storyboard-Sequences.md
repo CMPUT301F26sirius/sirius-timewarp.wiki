@@ -454,12 +454,6 @@ Relevant user stories under each frame.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story9-admin-logs.png]]
 
-**Storyboard 10**
-
-**Storyboard 11**
-
-**Storyboard 12**
-
 ### AI Citation
 
 Figma's AI model was accessed on October 19th to generate the basis of the UI-Mockup, with the following prompts:
