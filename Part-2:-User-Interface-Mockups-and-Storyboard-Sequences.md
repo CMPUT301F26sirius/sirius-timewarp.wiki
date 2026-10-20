@@ -386,6 +386,14 @@ Relevant user stories under each frame.
 
 Relevant user stories under each frame.
 
+**Storyboard 4: Send waitlisted notif**
+
+Relevant user stories under each frame.
+
+**Storyboard 5: Send reserving message**
+
+Relevant user stories under each frame.
+
 -->
 
 **Storyboard 1**
