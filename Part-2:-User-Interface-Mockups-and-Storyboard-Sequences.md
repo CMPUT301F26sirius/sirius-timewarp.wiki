@@ -442,9 +442,17 @@ Relevant user stories under each frame.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story7-entrant-alerts.png]]
 
-**Storyboard 8**
+**Storyboard 8: Admin Browse and Moderate Campsites, Users & Images**
 
-**Storyboard 9**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story8-admin-moderate.pdf]]
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story8-admin-moderate.png]]
+
+**Storyboard 9 Admin View Logged Messages & Notifications**
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story9-admin-logs.pdf]]
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story9-admin-logs.png]]
 
 **Storyboard 10**
 
