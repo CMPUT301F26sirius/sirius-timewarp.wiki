@@ -364,8 +364,8 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements.
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implicit, such as send message which would prompt a dialog box.
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.pdf]]
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.jpg]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/mockup/final-mockup-flat.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/mockup/final-mockup-flat.jpg]]
 `The above files contain the most up to date descriptions and User Story references.`
 
 ### Storyboard Sequences
