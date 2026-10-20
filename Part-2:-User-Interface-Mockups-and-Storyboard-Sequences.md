@@ -396,13 +396,21 @@ Relevant user stories under each frame.
 
 -->
 
-**Storyboard 1**
+**Storyboard 1: Entrant Make Reservation**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story1-Entrant_Make_Reservation.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story1-Entrant_Make_Reservation.webp]]
 
-**Storyboard 2**
+**Storyboard 2: Entrant Manage & Cancel Reservation**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story2-Entrant_Manage_and_Cancel_Reservation.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story2-Entrant_Manage_and_Cancel_Reservation.webp]]
 
-**Storyboard 3**
+**Storyboard 3: Entrant Browse & View Lottery Details**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story3-Entrant_Browse_View_Details_Join_Lotteries_and_Wait_Lists.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story3-Entrant_Browse_View_Details_Join_Lotteries_and_Wait_Lists.png]]
 
-**Storyboard 4**
+**Storyboard 4: Account Registration & Account Managment**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_Setup+Management.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_SetupManagement.png]]
 
 **Storyboard 5**
 
@@ -422,7 +430,7 @@ Relevant user stories under each frame.
 
 
 
-**AI Citation**
+### AI Citation
 
 Figma's AI model was accessed on October 19th to generate the basis of the UI-Mockup, with the following prompts:
 
