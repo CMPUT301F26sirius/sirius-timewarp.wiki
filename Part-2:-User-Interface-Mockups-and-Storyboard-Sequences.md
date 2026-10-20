@@ -422,7 +422,8 @@ Relevant user stories under each frame.
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story4-Landing_and_Account_SetupManagement.png]]
 
 **Storyboard 5**
-
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner browse and lottery.pdf]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story5-Owner browse and lottery.png]]
 **Storyboard 6**
 
 **Storyboard 7**
