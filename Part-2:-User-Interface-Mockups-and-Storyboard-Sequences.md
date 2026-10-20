@@ -3,6 +3,7 @@ This page contains User Interface Mockups and Storyboard Sequences. To minimize 
 
 This minimizes the UI burden by allowing us to reuse critical components across user types. We don't want to program a bespoke interface for each type of user, we want to abstraction similar flows.
 
+<!--
 ### Initial Planning
 
 Each element below is a major screen/component. They may have additional elements, and states, but represent a high level view. Just because there is one "Screen" listed, does not mean that each of these below requires a single UI mock up. It may require multiple to demonstrate the user flows.
@@ -357,12 +358,13 @@ US 03.11.01 ("As an admin, I should be able to be a campsite owner and/or entran
 
 - -> Notifications
     - -> Options: My Notifications, Sent Notifications (If Campsite Owner), All Notifications (If Administrator)
+-->
 
 ### User Interface Mockups
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements.
 To keep things simple, we omit confirmation dialogues, as these are reusable elements, but it can be assumed that safegaurds are in place. Other input is also implied, such as send message which would prompt a dialog box.
 
-
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/final-mockup-flat.jpg]]
 
 `Within the diagrams, reference the relevant requirements (US ##.##.##). Convincingly show all the requirements are covered.`
 `Should Reflect Each Level Of User`
