@@ -17,6 +17,7 @@ This repository hosts and documents the campsite reservation application we are 
 ## Meetings
 - [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
 - [Meeting 2 - October 15, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-2-%E2%80%90-October-15,-2026)
+- [Meeting 3 - October 22, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-3-%E2%80%90-October-22,-2026)
 
 ## Sprints
 - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
