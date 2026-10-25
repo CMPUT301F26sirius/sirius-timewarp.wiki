@@ -22,7 +22,7 @@ This repository hosts and documents the campsite reservation application we are 
 ## Sprints
 - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
 - [Sprint 2 - October 19-25, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-2-%E2%80%90-October-19%E2%80%9025,-2026)
-- [Sprint 3 - October 26-November 3, 2026]()
+- [Sprint 3 - October 26-November 3, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-3-%E2%80%90-October-26%E2%80%90November-2,-2026)
 
 ## Project Deliverables
 - Part 1
@@ -32,11 +32,11 @@ This repository hosts and documents the campsite reservation application we are 
   - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
   - [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Object%E2%80%90Oriented-Analysis-(CRC-Cards))
 - Part 3
-  - [Addressing Feedback]()
-  - [Sprint Planning and Reviews]()
-  - [Updated Product Backlog]()
-  - [Updated User Interface Mockups and Storyboard Sequences)]()
-  - [Object-Oriented Design (UML Diagram)]()
+  - [Updated Product Backlog](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-3:-Product-Backlog)
+  - [Updated User Interface Mockups and Storyboard Sequences)](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
+  - [Object-Oriented Design (UML Diagram)](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-3:-Object%E2%80%90Oriented-Design-(UML-Diagram))
+  - [Addressing Feedback](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Addressing+Feedback%3A+Part+2%22)
+  - [Sprint Planning and Reviews](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-3:-Sprint-Planning-and-Reviews)
 - ~Part 4~
   - ~[Updated Product Backlog]()~
   - ~[Updated User Interface Mockups and Storyboard Sequences)]()~
