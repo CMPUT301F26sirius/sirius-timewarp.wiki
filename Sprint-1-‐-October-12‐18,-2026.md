@@ -15,14 +15,14 @@
 
 ### Sprint Retrospective
 - What went well?
-  - `Text`
+  - N/A
 - What could be improved?
-  - `Text`
+  - N/A
 
 ### Sprint Review
 - Work Completed:
-  - `Text`
+  - N/A
 - Work Not Completed:
-  - `Text`
+  - N/A
 - System State:
-  - `Text`
+  - N/A
