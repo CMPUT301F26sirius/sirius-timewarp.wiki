@@ -138,6 +138,7 @@ To see all completed user stories by this checkpoint, [look here](https://github
       <td>3</td>
       <td>Low</td>
       <td>Half-Way Checkpoit</td>
+      <td>-</td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25">US 01.07.01</a></td>
