@@ -10,6 +10,7 @@
 - Interface (🔌)
 - Composable (🧩)
 - Model (📐)
+- View Model (🔄)
 - Implementation (🧱)
 - Other (📄)
 
@@ -42,7 +43,7 @@
 │   ├── 📁 example
 │   │   ├── 📌 Screen, view model for screen, and any additional members that are necessary. Viewmodel should be sufficient in most cases.
 │   │   ├── 🧩 ExampleScreen.kt
-│   │   └── 🧱 ExampleViewModel.kt
+│   │   └── 🔄 ExampleViewModel.kt
 │   ├── 📁 ...
 │   ...
 ├── 📁 navigation
