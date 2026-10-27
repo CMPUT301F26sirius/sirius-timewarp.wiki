@@ -51,6 +51,8 @@ Nouns:
     <li>Entrant</li>
     <li>Campsite Owner</li>
     <li>Administrator</li>
+    <li>Image</li>
+    <li>Notification</li>
     <li>FirebaseService</li>
   </ul></td></tr>
 </table>
@@ -93,13 +95,16 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>User</li>
-    <li>Campsite</li>
-    <li>Lottery</li>
-    <li>Reservation</li>
-    <li>Waiting List</li>
-    <li>Notification</li>
-    <li>Messages</li>
+    <li>User (Notification settings)</li>
+    <li>Campsite (Filter, Search, View Details, Rules, Campsite rates)</li>
+    <li>Location (Filter by Location)</li>
+    <li>Lottery (Join or Leave lottery)</li>
+    <li>Waitlist (Join or Leave lottery)</li>
+    <li>Reservation (Accept, Decline, Make, View)</li>
+    <li>Availability Schedule (Select Dates)</li>
+    <li>Campsite Ratings</li>
+    <li>Notification (Receive)</li>
+    <li>Messages (Receive)</li>
   </ul></td></tr>
 </table>
 
@@ -124,13 +129,15 @@ Nouns:
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
-    <li>Campsite</li>
-    <li>Image</li>
-    <li>Reservation</li>
-    <li>Lottery</li>
-    <li>Waiting List</li>
-    <li>Notification</li>
-    <li>Message</li>
+    <li>Campsite (Create, Manage)</li>
+    <li>Availability Schedule (Set Availability dates)</li>
+    <li>Image (Campsite Images)</li>
+    <li>Lottery (Create, Edit Lottery)</li>
+    <li>Waiting List (View and Manage)</li>
+    <li>Reservation (View and Manage)</li>
+    <li>QR Code Service (Generate codes)</li>
+    <li>Notification (Send)</li>
+    <li>Message (Send)</li>
   </ul></td></tr>
 </table>
 
@@ -155,13 +162,12 @@ Nouns:
   <td><ul>
     <!-- Collaborators -->
     <li>User</li>
-    <li>Entrant</li>
-    <li>CampsiteOwner</li>
-    <li>Campsite</li>
-    <li>Rating</li>
+    <li>Entrant (Act as)</li>
+    <li>CampsiteOwner (Act as, Remove)</li>
+    <li>Campsite (Browse, Remove)</li>
     <li>Image</li>
-    <li>Notifications</li>
-    <li>Messages</li>
+    <li>Notifications (Review)</li>
+    <li>Messages (Review)</li>
   </ul></td></tr>
 </table>
 
@@ -250,9 +256,8 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Campsite Owner</li>
-    <li>Campsite</li>
-    <li>Entrant</li>
+    <li>Campsite (Has its address/coordinates)</li>
+    <li>Entrant (Filter by Location, Map)</li>
   </ul></td></tr>
 </table>
 
@@ -268,8 +273,9 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Campsite</li>
-    <li>User</li>
+    <li>Campsite (Finds it, Shows details)</li>
+    <li>Lottery (Scan code to join)</li>
+    <li>Entrant (Scan the code)</li>
   </ul></td></tr>
 </table>
 
@@ -288,13 +294,12 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Entrant</li>
-    <li>User</li>
-    <li>Campsite</li>
-    <li>Notification</li>
-    <li>Lottery</li>
+    <li>Entrant (Accept, Decline)</li>
+    <li>User (Reservation User)</li>
+    <li>Campsite (Reserved Campsite)</li>
+    <li>Lottery (Linked Lottery)</li>
     <li>AvailabilitySchedule</li>
-    <li>FirebaseService</li>
+    <li>FirebaseService (Stored Details/Status)</li>
   </ul></td></tr>
 </table>
 
@@ -315,9 +320,11 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Entrant</li>
+    <li>CampsiteOwner (Creates and Edits Lottery)</li>
+    <li>Campsite (In the Lottery)</li>
     <li>WaitingList</li>
-    <li>Reservation</li>
+    <li>Reservation (Winners Reserve)</li>
+    <li>Notificaiton (Winner and Loser Results)</li>
     <li>FirebaseService</li>
   </ul></td></tr>
 </table>
@@ -378,10 +385,11 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Reservation</li>
-    <li>CreateCSVFile</li>
-    <li>WaitingList</li>
-    <li>FirebaseService</li>
+    <li>Reservation (Confirmation and Cancellation Content)</li>
+    <li>CreateCSVFile (Attatch a CSV File)</li>
+    <li>WaitingList (Recipients)</li>
+    <li>Entrant (Recipients)</li>
+    <li>FirebaseService (Logs for Notification)</li>
   </ul></td></tr>
 </table>
 
@@ -415,9 +423,8 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>Reservation</li>
-    <li>Campsite</li>
-    <li>Lottery</li>
+    <li>Reservation (Revome Booked Days)</li>
+    <li>Campsite (Days Availabe to Select)</li>
   </ul></td></tr>
 </table>
 
@@ -450,8 +457,9 @@ Nouns:
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>FirebaseService</li>
-    <li>Campsite</li>
+    <li>QRCode (Produce the Code)</li>
+    <li>FirebaseService (Saves the Code)</li>
+    <li>Campsite (DeepLink Targer)</li>
   </ul></td></tr>
 </table>
 
