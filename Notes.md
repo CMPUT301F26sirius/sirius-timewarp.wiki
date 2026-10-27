@@ -1,10 +1,10 @@
 ### Graeme
 - Add example KDoc
 - Add Example Test Cases
-- Firebase rules
+- Work on Github Rules
+- Firebase Rules
 - Github secrets for google JSON.
 - Get filter/register working so team can see how hilt works
-
 
 ### Hammad - Reminders for everyone:
 - Constant communication in the discord (commits, pull request, finished user story, etc. Better to communicate more than necessary than not enough)
