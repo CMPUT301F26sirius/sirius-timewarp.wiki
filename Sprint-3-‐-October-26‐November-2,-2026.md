@@ -8,23 +8,23 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 01.12.01 - View Details By QR](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/32),
   [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34),
   [US 01.01.03 - Show Filtered Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/10)
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 12 hours)_
 - Hammad: (
   [US 02.01.02 - Provide Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/35),
   [US 01.07.03 - Update Profile](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/27),
   [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8),
   [US 01.01.02 - Filter Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/9)
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 12 hours)_
 - Muhammad: (
   [US 02.03.01 - View My Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/39),
   [US 01.01.05 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
   [US 01.01.04 - View Summarized Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/11)
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 12 hours)_
 - Robert: (
   [US 01.07.02 - Cancellation Confirmation Notification](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/26), 
   [US 01.07.01 - Entrant Cancel Campsite Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25), 
   [US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 12 hours)_
 - Vlad: (
   [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
   [US 02.01.03 - Update Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36),
@@ -36,10 +36,11 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   [](),
   []()
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 12 hours)_
 
 ### Questions For Meeting
   - Should notifications be push notifications, in app notifications or both?
+  - How should we handle the database? We don't want to expose our API key so should we invite you and make the repo private.
 
 ### Sprint Retrospective
 - What went well?
