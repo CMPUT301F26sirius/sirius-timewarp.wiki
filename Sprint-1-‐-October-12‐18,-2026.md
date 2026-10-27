@@ -1,8 +1,5 @@
 ## Sprint 1 - October 12-18, 2026
 
-### User Story Delegation
-- Person: Description (US Reference) _(Estimated Time: # hours)_
-
 ### Questions For Meeting
 - How to auth user without password
 - What happens when a user deletes their account
@@ -12,17 +9,3 @@
 - Who is the system? As a campsite owner, I want the system to automatically draw winners after the registration period ends.
 - Clarify "As a campsite owner, I want to message a user who is reserving my campsite."
 - Clarify "As an admin, I want to remove registered campsites.". What happens to resevations? They are related to campsites. Users resevations past or active have problem.
-
-### Sprint Retrospective
-- What went well?
-  - N/A
-- What could be improved?
-  - N/A
-
-### Sprint Review
-- Work Completed:
-  - N/A
-- Work Not Completed:
-  - N/A
-- System State:
-  - N/A

@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Rules](Rules)
+- [Notes](Notes)
 - Meetings
   - [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
   - [Meeting 2 - October 15, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-2-%E2%80%90-October-15,-2026)
