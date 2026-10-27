@@ -1,5 +1,5 @@
 ## Project Structure
-- Follows similar strcuture to https://github.com/android/architecture-samples.
+- Follows similar structure to: https://github.com/android/architecture-samples.
 - App architecture reference: https://developer.android.com/topic/architecture/intro
 - Hilt reference: https://developer.android.com/training/dependency-injection/hilt-android
 
