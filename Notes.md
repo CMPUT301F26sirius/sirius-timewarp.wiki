@@ -1,6 +1,8 @@
 ### Graeme
-- Propose firebase structure. We don't want nested data probably.
 - Work on bottom bar/nav and register screen
+- Device auth
+- Static (stored in app) images, vs dynamic (db) images.
+- Propose firebase structure. We don't want nested data probably.
 - Get filter/register working so team can see how hilt works
 - .
 - Firebase Rules
