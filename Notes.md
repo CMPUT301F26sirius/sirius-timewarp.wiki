@@ -2,8 +2,7 @@
 - Propose firebase structure. We don't want nested data probably.
 - Work on bottom bar/nav and reg screen
 - Get filter/register working so team can see how hilt works
-
-
+- .
 - Add example KDoc
 - Add Example Test Cases
 - Work on Github Rules
