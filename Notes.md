@@ -1,15 +1,15 @@
 ### Graeme
-- Add testing acceptance criteria to issues
 - Propose firebase structure. We don't want nested data probably.
-- Work on bottom bar/nav and reg screen
+- Work on bottom bar/nav and register screen
 - Get filter/register working so team can see how hilt works
-- Hot docs on organization
+- .
+- Firebase Rules
+- Github secrets for google JSON.
 - .
 - Add example KDoc
 - Add Example Test Cases
+- .
 - Work on Github Rules
-- Firebase Rules
-- Github secrets for google JSON.
 
 ### Hammad - Reminders for everyone:
 - Constant communication in the discord (commits, pull request, finished user story, etc. Better to communicate more than necessary than not enough)
