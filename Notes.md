@@ -1,4 +1,5 @@
 ### Graeme
+- Propose firebase structure. We don't want nested data probably.
 - Add example KDoc
 - Add Example Test Cases
 - Add package for fake repositories. Necessary for testing.
