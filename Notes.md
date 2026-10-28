@@ -1,6 +1,8 @@
 ### Graeme
 - Add example KDoc
 - Add Example Test Cases
+- Add package for fake repositories. Necessary for testing.
+- Add package for mock repositories. Necessary for dev.
 - Work on Github Rules
 - Firebase Rules
 - Github secrets for google JSON.
