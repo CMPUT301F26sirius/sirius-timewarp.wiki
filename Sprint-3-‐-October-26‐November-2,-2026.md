@@ -8,6 +8,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 01.12.01 - View Details By QR](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/32),
   [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34),
   [US 01.01.03 - Show Filtered Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/10)
+  [US 01.09.01 - Device Authentication](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/29),
 ) _(Estimated Time: 12 hours)_
 - Hammad: (
   [US 02.01.02 - Provide Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/35),
@@ -32,7 +33,6 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 02.04.03 - Set Lottery Registration Period](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/42)
 )
 - Eric: (
-  [US 01.09.01 - Device Authentication](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/29),
   [](),
   [](),
   []()
