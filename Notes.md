@@ -1,11 +1,11 @@
 ### Graeme
-- Work on bottom bar/nav and register screen
+- Work on bottom bar/nav, register screen. & loading screen
 - Device auth
-- Static (stored in app) images, vs dynamic (db) images.
-- Propose firebase structure. We don't want nested data probably.
+- .
+- Db images.
 - Get filter/register working so team can see how hilt works
 - .
-- Firebase Rules
+- Firebase Rules & auth
 - Github secrets for google JSON.
 - .
 - Add example KDoc
