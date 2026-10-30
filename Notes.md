@@ -1,5 +1,5 @@
 ### Graeme
-- Models
+- Make a a very simple campsite details. Should use flows (user, auth) to determine view, details (campsite flow) and I believe reservations flow for owners/admins. Updates state when target camp id changes.
 - Modularize with usecases
 - Firebase images.
 - Firebase rules.
