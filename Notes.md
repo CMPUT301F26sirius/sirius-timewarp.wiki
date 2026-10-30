@@ -1,15 +1,13 @@
 ### Graeme
-- Work on bottom bar/nav, register screen. & loading screen
-- Device auth
-- .
-- Db images.
-- Get filter/register working so team can see how hilt works
-- .
-- Firebase Rules & auth
-- Github secrets for google JSON.
-- .
+- Work on bottom bar/nav & templates
+- Firebase images.
+- Firebase rules.
 - Add example KDoc
 - Add Example Test Cases
+- .
+- Share google json
+- .
+- Get filter/register working so team can see how hilt works
 - .
 - Work on Github Rules
 
