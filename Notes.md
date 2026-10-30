@@ -3,13 +3,12 @@
 - Modularize with usecases
 - Firebase images.
 - Firebase rules.
+- .
 - Add example KDoc
 - Add Example Test Cases
-- .
 - Share google json
 - .
 - Get filter/register working so team can see how hilt works
-- .
 - Work on Github Rules
 
 ### Hammad - Reminders for everyone:
