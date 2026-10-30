@@ -1,14 +1,13 @@
 ### Graeme
-- Make a a very simple campsite details. Should use flows (user, auth) to determine view, details (campsite flow) and I believe reservations flow for owners/admins. Updates state when target camp id changes.
+- Make a standardized error/retry screen
 - Modularize with usecases
+- .
+- Add Example KDoc
+- Add Example Test Cases
+- .
 - Firebase images.
 - Firebase rules.
 - .
-- Add example KDoc
-- Add Example Test Cases
-- Share google json
-- .
-- Get filter/register working so team can see how hilt works
 - Work on Github Rules
 
 ### Hammad - Reminders for everyone:
