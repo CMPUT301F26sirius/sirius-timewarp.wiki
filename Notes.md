@@ -1,5 +1,6 @@
 ### Graeme
 - Work on bottom bar/nav & templates
+- Deeplinking.
 - Firebase images.
 - Firebase rules.
 - Add example KDoc
