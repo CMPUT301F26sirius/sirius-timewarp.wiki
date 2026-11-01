@@ -10,7 +10,7 @@
   - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
   - [Sprint 2 - October 19-25, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-2-%E2%80%90-October-19%E2%80%9025,-2026)
   - [Sprint 3 - October 26-November 1, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-3-%E2%80%90-October-26%E2%80%90November-1,-2026)
-  - [Sprint 4 - November 2-8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-4-%E2%80%90-Novermber-2%E2%80%908,-2026)
+  - [Sprint 4 - November 2-8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-4-%E2%80%90-November-2%E2%80%908,-2026)
 - Project Deliverables
   - Part 1
     - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)
