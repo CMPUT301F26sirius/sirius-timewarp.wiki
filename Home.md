@@ -18,11 +18,13 @@ This repository hosts and documents the campsite reservation application we are 
 - [Meeting 1 - October 8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-1-%E2%80%90-October-8,-2026)
 - [Meeting 2 - October 15, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-2-%E2%80%90-October-15,-2026)
 - [Meeting 3 - October 22, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-3-%E2%80%90-October-22,-2026)
+- [Meeting 4 - October 29, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-4-%E2%80%90-October-29,-2026)
 
 ## Sprints
 - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
 - [Sprint 2 - October 19-25, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-2-%E2%80%90-October-19%E2%80%9025,-2026)
-- [Sprint 3 - October 26-November 3, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-3-%E2%80%90-October-26%E2%80%90November-2,-2026)
+- [Sprint 3 - October 26-November 1, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-3-%E2%80%90-October-26%E2%80%90November-1,-2026)
+- [Sprint 4 - November 2-8, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-4-%E2%80%90-Novermber-2%E2%80%908,-2026)
 
 ## Project Deliverables
 - Part 1
