@@ -1,13 +1,11 @@
 ### Graeme
 - Make a standardized error/retry screen
-- Modularize with usecases
 - .
 - Add Example KDoc
 - Add Example Test Cases
 - .
 - Firebase images.
 - Firebase rules.
-- .
 - Work on Github Rules
 
 ### Hammad - Reminders for everyone:
