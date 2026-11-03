@@ -1,7 +1,7 @@
 ## Sprint 3 - October 26-November 1, 2026
 
 ### User Story Delegation
-This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are realiant on one another. Assignees will be added and removed from issues as necessary.
+This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are reliant on one another. Assignees will be added and removed from issues as necessary.
 
 - Graeme: Working on QR codes, campsite creation and skeleton for viewing campsite results. (
   [US 02.02.01 - Generate QR Details Link](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/38),
@@ -46,14 +46,17 @@ This is a rough outline for user story delegation this week. We expect there to 
 
 ### Sprint Retrospective
 - What went well?
-  - `Text`
+  - Good coordination. Minimized merge conflicts.
+  - Solid base for the project.
 - What could be improved?
-  - `Text`
+  - Communication around testing.
+  - Better coordination when working on similar parts.
 
 ### Sprint Review
 - Work Completed:
-  - `Text`
+  - `N/A`
 - Work Not Completed:
-  - `Text`
+  - No user stories completed entirely. Polish and review for next week.
 - System State:
-  - `Text`
+  - Can boot into the app, get authenticated and view a list of campsites from firebase.
+  - Can click on a campsite to view it, ratings, owner profile info, reservations and lotteries.
