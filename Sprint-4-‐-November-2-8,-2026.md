@@ -27,10 +27,11 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   []()
 ) _(Estimated Time: 12 hours)_
-- Vlad: (
-  [](),
-  [](),
-  []()
+- Vlad: Working on Register/Edit screens with Graeme, some database queries. finishing  (
+  [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
+  [US 02.01.03 - Update Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36),
+  [US 02.04.04 - Set Lottery Booking Period](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/43), 
+  [US 02.04.03 - Set Lottery Registration Period](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/42) )
 )
 - Eric: Working on Lottery Screens, need to revisit Reservation Confirmation and Integrate. (
   [User Story: US 01.05.01 - Reservation Confirmation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/21),
