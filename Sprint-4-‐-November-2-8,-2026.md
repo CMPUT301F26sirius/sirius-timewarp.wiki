@@ -45,8 +45,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [User Story: US 01.02.01 - Join Lottery Waitlist](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/14)) _(Estimated Time: 12 hours)_
 
 ### Questions For Meeting
-  - Should notifications be push notifications, in app notifications or both?
-  - How should we handle the database? We don't want to expose our API key so should we invite you and make the repo private.
+  - ``
 
 ### Sprint Retrospective
 - What went well?
