@@ -3,7 +3,7 @@
 ### User Story Delegation
 This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are realiant on one another. Assignees will be added and removed from issues as necessary.
 
-- Graeme: Working on QR codes, campsite creation and skeleton for viewing campsite results. (
+- Graeme: Working on QR codes, app policy, site details & registering w/ vlad, finishing auth. (
   [US 02.02.01 - Generate QR Details Link](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/38),
   [US 01.12.01 - View Details By QR](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/32),
   [US 01.09.01 - Device Authentication](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/29),
