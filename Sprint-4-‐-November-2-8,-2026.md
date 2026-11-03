@@ -3,10 +3,14 @@
 ### User Story Delegation
 This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are realiant on one another. Assignees will be added and removed from issues as necessary.
 
-- Graeme: (
-  [](),
-  [](),
-  []()
+- Graeme: Working on QR codes, campsite creation and skeleton for viewing campsite results. (
+  [US 02.02.01 - Generate QR Details Link](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/38),
+  [US 01.12.01 - View Details By QR](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/32),
+  [US 01.09.01 - Device Authentication](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/29),
+  [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
+  [US 02.01.04 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
+  [US 01.11.01 - App Policy & Guidelines](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/31),
+  [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34),
 ) _(Estimated Time: 24 hours)_
 - Hammad: (
   [](),
