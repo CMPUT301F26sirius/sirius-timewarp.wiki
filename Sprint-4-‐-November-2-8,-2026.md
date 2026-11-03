@@ -14,8 +14,8 @@ This is a rough outline for user story delegation this week. We expect there to 
 ) _(Estimated Time: 24 hours)_
 - Hammad: Working on View My campsites, provide campsite details, search campsites (
   [US 02.03.01 - View My Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/39),
-  [US 02.01.02 - Provide Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/35),
-  [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8),
+  [US 01.02.02 - Leave lottery waitlist](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/35),
+  [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/15),
   [US 01. 06.02 - Entrant View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/24)
 ) _(Estimated Time: 24 hours)_
 - Muhammad: Working on the Filter Campsite, View Detailed Campsite information, Set Lottery Winner Count, Set Lottery Waitlist Capacity ( 
