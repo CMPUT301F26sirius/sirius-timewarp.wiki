@@ -186,7 +186,6 @@ Nouns:
     <li>Hold its rating</li>
     <li>Hold its reservations</li>
     <li>Hold its QR code</li>
-    <li>Holds name, details, occupancy, price, rules, cancellation policy</li>
     <li>Can reference a promotional image</li>
   </ul></td>
   <td><ul>
@@ -249,9 +248,8 @@ Nouns:
   <tr><td><ul>
     <!-- Responsibilities -->
     <li>Have address/cordinates of a Campsite </li>
-    <li>Filter Campsite by location </li>
-    <li>Map for Entrants </li>
-    <li>Campsite Owner, Campsite,Entrant </li>
+    <li>Matchs Campsites to a location filter </li>
+    <li>Provide cordinates Entrants use to show campsites on a amp </li>
 
   </ul></td>
   <td><ul>
@@ -267,9 +265,8 @@ Nouns:
   <tr><th>Responsibilities</th><th>Collaborators</th></tr>
   <tr><td><ul>
     <!-- Responsibilities -->
-    <li>Generate unique code for each Campsite </li>
-    <li>Scan to join lottery </li>
-    <li>Scan to see the Campsite details </li>
+    <li>Holds the encoded data such as campsite link and details </li>
+    <li>Knows which Campsite to point to</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
@@ -358,12 +355,9 @@ Nouns:
     <li>Automatically send notifications to winners</li>
     <li>Automatically send resevation/booking invites to entrants</li>
     <li>Ensures that next winner is selected if an entrant<br>declines or cancels</li>
-    <li>Generate QR Codes</li>
-    <li>(Likely much more automation, this one is likely to grow)</li>
   </ul></td>
   <td><ul>
     <!-- Collaborators -->
-    <li>QRCodeService</li>
     <li>WaitList</li>
     <li>Lottery</li>
     <li>Entrant</li>
@@ -459,7 +453,7 @@ Nouns:
     <!-- Collaborators -->
     <li>QRCode (Produce the Code)</li>
     <li>FirebaseService (Saves the Code)</li>
-    <li>Campsite (DeepLink Targer)</li>
+    <li>Campsite (Target it points to)</li>
   </ul></td></tr>
 </table>
 
