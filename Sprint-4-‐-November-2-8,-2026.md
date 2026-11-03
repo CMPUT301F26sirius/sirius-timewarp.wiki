@@ -1,4 +1,4 @@
-## Sprint 4 - November 26-8, 2026
+## Sprint 4 - November 2-8, 2026
 
 ### User Story Delegation
 This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are realiant on one another. Assignees will be added and removed from issues as necessary.
