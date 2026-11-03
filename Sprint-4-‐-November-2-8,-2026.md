@@ -10,7 +10,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
   [US 02.01.04 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
   [US 01.11.01 - App Policy & Guidelines](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/31),
-  [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34),
+  [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34)
 ) _(Estimated Time: 24 hours)_
 - Hammad: (
   [](),
