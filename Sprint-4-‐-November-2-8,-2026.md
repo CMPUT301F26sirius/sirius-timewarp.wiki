@@ -24,11 +24,11 @@ This is a rough outline for user story delegation this week. We expect there to 
   [User Story: US 02.04.05 - Set Lottery Winner Count](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/44),
   [User Story: US 02.04.07 - Set Lottery Waitlist Capacity](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/46)
 ) _(Estimated Time: 24 hours)_
-- Robert: Finished cancel reservation and the available-dates logic + calendar component, now working on the reservations list and cancellation notification/CSV (
+- Robert: Finished cancel reservation and the available-dates logic + calendar component, the reservations list and cancellation notification/CSV. Now working on view owner's campsites (
   [User Story: US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
   [User Story: US 01.07.01 - Entrant Cancel Campsite Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25),
   [User Story: US 01.07.02 - Cancellation Confirmation Notification & CSV](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/26),
-  [User Story: US 01.06.01 - Entrant View Active Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/23)
+  [User Story: US 02.03.01 - View My Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/39)
 ) _(Estimated Time: 24 hours)_
 - Vlad: Working on Register/Edit screens with Graeme, some database queries. finishing  (
   [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
