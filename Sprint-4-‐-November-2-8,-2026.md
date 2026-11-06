@@ -26,8 +26,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 01.01.04 - View Summarized Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/11),
   [User Story: US 01.01.05 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
   [US 03.04.01 - Admin Browse Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/61)
-  
-) _(Estimated Time: 28 hours)_
+  ) _(Estimated Time: 28 hours)_
 - Robert: Finished cancel reservation and the available-dates logic + calendar component, the reservations list and cancellation notification/CSV. Now working on view owner's campsites (
   [User Story: US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
   [User Story: US 01.07.01 - Entrant Cancel Campsite Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25),
