@@ -12,12 +12,15 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 01.11.01 - App Policy & Guidelines](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/31),
   [US 02.01.01 - Register Campsite](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34)
 ) _(Estimated Time: 24 hours)_
-- Hammad: Working on View My campsites, provide campsite details, search campsites (
-  [US 02.03.01 - View My Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/39),
-  [US 01.02.02 - Leave lottery waitlist](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/35),
-  [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/15),
-  [US 01. 06.02 - Entrant View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/24)
-) _(Estimated Time: 24 hours)_
+- Hammad: Finished Join Lottery Waitlist, Leave Lottery Waitlist, Update Profile, Join Active Lottery From Campsite Details, Entrant View  
+  Active Reservations, Entrant View Past Reservations(
+  [US 01.02.01 - Join Lottery Waitlist](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/14),
+  [US 01.02.02 - Leave Lottery Waitlist](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/15),
+  [US 01.07.03 - Update Profile](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/27),
+  [US 01.06.02 - Entrant View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/24)
+  [US 01.06.01 - Entrant View Active Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/23),
+  [US 01.06.02 - Entrant View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/24),
+  ) _(Estimated Time: 30 hours)_
 - Muhammad: Finished Search Campsite, Filter Campsite, Show Filtered Campsites,View Summarized Campsite Information
 ,View Detailed Campsite Information, Admin Browse Campsites ( 
   [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8),
