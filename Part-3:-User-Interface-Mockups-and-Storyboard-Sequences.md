@@ -6,7 +6,7 @@ Feedback: **Users should not be allowed to register as an admin!**
 
 Action: **Added admin pin**
 
-<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png" width="200">
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png" width="130">
 
 ## Storyboard Sequences Updates
 
