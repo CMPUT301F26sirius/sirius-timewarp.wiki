@@ -30,12 +30,13 @@ This is a rough outline for user story delegation this week. We expect there to 
   [User Story: US 01.01.05 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
   [US 03.04.01 - Admin Browse Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/61)
   ) _(Estimated Time: 28 hours)_
-- Robert: Finished cancel reservation and the available-dates logic + calendar component, the reservations list and cancellation notification/CSV. Now working on view owner's campsites (
+- Robert: Finished cancel reservation (Manage reservation screen, cancellation notification and CSV), reservation confirmation for lottery winners (Make reservation screen, confirmation notification and CSV), the available-dates logic and calendar component, and fixed the ReservationDetails test. Worked on view my campsites (owner list now lives in Browse's My Campsites tab). (
   [User Story: US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
+  [User Story: US 01.05.01 - TITLE](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/21),
+  [User Story: US 01.05.02 - Reservation Confirmation Notification & CSV](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/22),
   [User Story: US 01.07.01 - Entrant Cancel Campsite Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25),
-  [User Story: US 01.07.02 - Cancellation Confirmation Notification & CSV](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/26),
-  [User Story: US 02.03.01 - View My Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/39)
-) _(Estimated Time: 24 hours)_
+  [User Story: US 01.07.02 - Cancellation Confirmation Notification & CSV](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/26)
+) _(Estimated Time: XX hours)_
 - Vlad: Working on Register/Edit screens with Graeme, some database queries. finishing  (
   [US 02.01.04 - View My Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/37),
   [US 02.01.03 - Update Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36),
