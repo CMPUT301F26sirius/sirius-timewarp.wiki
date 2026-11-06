@@ -2,11 +2,67 @@ In this deliverable, we address [feedback on our storyboard](https://github.com/
 
 ## User Interface Mockups Updates
 
-Feedback: **Users should not be allowed to register as an admin!**
+Feedback: **Users should not be allowed to register as an admin...**
 
 Action: **Added admin pin**
 
 <img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png" width="130">
+
+<hr>
+
+Feedback: **“Pet Friendly” is the best term to use**
+
+Action: **Fixed mock up**
+
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/pet-friendly.png" width="130">
+
+<hr>
+
+Feedback: **User and campsite look similar**
+
+Action: **Permissions are handled appropriately in app**
+
+<hr>
+
+Feedback: **Booked and Booking might be confusing for users**
+
+Action: **Addressed in app**
+
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/booking.png" width="130">
+
+<hr>
+
+Feedback: **“You are on your way!” and other headings are larger than the actual header...sizing and a match between pages matters.s**
+
+Action: **Addressed in app. We use a composable to enforce consistent style.**
+
+<hr>
+
+Feedback: **“The dates of the stay aren’t explicitly stated at first glance on the reservation card"**
+
+Action: **"Dates of stay are highlighted in green on our present mock up, including month dates and the month. However, we will probably implement this differently in the actual app.**
+
+<hr>
+
+Feedback: **"The notifications seem to be missing a button on the user side because the owner has a ‘Sent’ tab, making the UI look awkward."**
+
+Action: **Exclude receive tab in entrant ui**
+
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/no-recv.png" width="130">
+
+<hr>
+
+Feedback: **“optionally add more into “What’s here” during production"**
+
+Action: **Will likely add in production.**
+
+<hr>
+
+Feedback: **“When rejecting reservations, softer wording is recommended"**
+
+Action: **To be addressed in app. Mock up that includes softer wording.**
+
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/softer-wording.png" width="130">
 
 ## Storyboard Sequences Updates
 
