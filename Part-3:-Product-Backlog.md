@@ -214,7 +214,6 @@ To see all completed user stories by this checkpoint, [look here](https://github
       <th width="40%">Partial User Story Description</th>
       <th width="10%">Story Points</th>
       <th width="10%">Risk Level</th>
-      <th width="17%">Release Target</th>
       <th width="7%">Completed</th>
     </tr>
     <tr>
@@ -398,7 +397,6 @@ To see all completed user stories by this checkpoint, [look here](https://github
       <th width="40%">Partial User Story Description</th>
       <th width="10%">Story Points</th>
       <th width="10%">Risk Level</th>
-      <th width="17%">Release Target</th>
       <th width="7%">Completed</th>
     </tr>
     <tr>
