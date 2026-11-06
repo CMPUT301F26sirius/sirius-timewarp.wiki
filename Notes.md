@@ -1,12 +1,4 @@
 ### Graeme
-- Make a standardized error/retry screen
-- .
-- Add Example KDoc
-- Add Example Test Cases
-- .
-- Firebase images.
-- Firebase rules.
-- Work on Github Rules
 
 ### Hammad - Reminders for everyone:
 - Constant communication in the discord (commits, pull request, finished user story, etc. Better to communicate more than necessary than not enough)
