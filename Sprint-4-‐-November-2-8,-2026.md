@@ -18,12 +18,16 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/15),
   [US 01. 06.02 - Entrant View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/24)
 ) _(Estimated Time: 24 hours)_
-- Muhammad: Working on the Filter Campsite, View Detailed Campsite information, Set Lottery Winner Count, Set Lottery Waitlist Capacity ( 
+- Muhammad: Finished Search Campsite, Filter Campsite, Show Filtered Campsites,View Summarized Campsite Information
+,View Detailed Campsite Information, Admin Browse Campsites ( 
+  [US 01.01.01 - Search Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8),
   [User Story: US 01.01.02 - Filter Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/9),
+  [US 01.01.03 - Show Filtered Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/10),
+  [US 01.01.04 - View Summarized Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/11),
   [User Story: US 01.01.05 - View Detailed Campsite Information](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/12),
-  [User Story: US 02.04.05 - Set Lottery Winner Count](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/44),
-  [User Story: US 02.04.07 - Set Lottery Waitlist Capacity](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/46)
-) _(Estimated Time: 24 hours)_
+  [US 03.04.01 - Admin Browse Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/61)
+  
+) _(Estimated Time: 28 hours)_
 - Robert: Finished cancel reservation and the available-dates logic + calendar component, the reservations list and cancellation notification/CSV. Now working on view owner's campsites (
   [User Story: US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
   [User Story: US 01.07.01 - Entrant Cancel Campsite Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/25),
