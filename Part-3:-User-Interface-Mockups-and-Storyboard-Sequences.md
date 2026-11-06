@@ -1,20 +1,34 @@
 In this deliverable, we address [feedback on our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/82) and [feedback on our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/81). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we address the feedback, bullet by bullet, for screens which have to be tweaked.
 
-### User Interface Mockups Updates
+## User Interface Mockups Updates
 
 **Change: 1**
 
 **Change: #**
 
-### Storyboard Sequences Updates
+## Storyboard Sequences Updates
 
-**Change: 1**
+Feedback: **Make sure the user doesn’t receive “you cancelled before …” as a notification if the owner is cancelling their reservation. It will not make sense if that is the case. Minor issue, optional.**
 
-**Change: #**
+Action: **Will be addressed in app. You cancelled, is in the case that you cancel your own reservation. There will be a different notification if a owner cancels/rejects a users notification.**
 
-**Storyboard #: Text**
+<hr>
 
-### AI Citation
+Feedback: **For Admin, try to have confirmation dialogs pop up before they delete, otherwise you may accidentally delete campsites while testing.**
+
+Action: **Were omitted from storyboards for the sake of simplicity. Confirmation dialogues will be mandated for any sensitive user actions for our final product.**
+
+Issue: [Confirmation Dialogues For Sensitive User Actions](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/137)
+
+<hr>
+
+Feedback: **The full log could have export functionality for admins.**
+
+Action: **Will be integrated into product. A simple button will do, and does not require mock up.**
+
+Issue: [Admin Export Log Functionality](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/138)
+
+## AI Citation
 
 Figma's AI model was accessed on October 19th to generate the basis of the UI-Mockup, with the following prompts:
 
