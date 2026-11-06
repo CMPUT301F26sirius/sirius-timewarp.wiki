@@ -6,7 +6,7 @@ We assigned the Risk Level (High-Low) based on the likeliness of incompletion, a
 
 To see a comprehensive view of deliverable and the status of user stories, view our [project board](https://github.com/orgs/CMPUT301F26sirius/projects/1).
 
-To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22).
+To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22). The most up to date data can be found there.
 
 ### Entrant User Stories
 
@@ -203,7 +203,6 @@ To see all completed user stories by this checkpoint, [look here](https://github
     </tr>
   </tbody>
 </table>
-* Promoted to Half-Way from Final
 
 ### Campsite Owner User Stories
 
@@ -386,7 +385,6 @@ To see all completed user stories by this checkpoint, [look here](https://github
     </tr>
   </tbody>
 </table>
-* Promoted to Half-Way from Final
 
 ### Admin User Stories
 
@@ -468,53 +466,6 @@ To see all completed user stories by this checkpoint, [look here](https://github
       <td>2</td>
       <td>Low</td>
       <td>-</td>
-    </tr>
-  </tbody>
-</table>
-* Promoted to Half-Way from Final
-
-### Summary
-<table style="border-collapse: collapse; width: 100%;">
-  <thead>
-    <tr>
-      <th>Release Target</th>
-      <th>Risk Level</th>
-      <th>Average Story Points</th>
-      <th>Story Count</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="3">Half-Way Checkpoint</td>
-      <td>High</td>
-      <td>5.43</td>
-      <td>7</td>
-    </tr>
-    <tr>
-      <td>Medium</td>
-      <td>3.93</td>
-      <td>15</td>
-    </tr>
-    <tr>
-      <td>Low</td>
-      <td>2.69</td>
-      <td>13</td>
-    </tr>
-    <tr>
-      <td rowspan="3">Final Checkpoint</td>
-      <td>High</td>
-      <td>6.25</td>
-      <td>8</td>
-    </tr>
-    <tr>
-      <td>Medium</td>
-      <td>4.31</td>
-      <td>13</td>
-    </tr>
-    <tr>
-      <td>Low</td>
-      <td>1.75</td>
-      <td>4</td>
     </tr>
   </tbody>
 </table>
