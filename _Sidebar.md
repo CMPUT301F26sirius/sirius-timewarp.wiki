@@ -6,6 +6,7 @@
   - [Meeting 2 - October 15, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-2-%E2%80%90-October-15,-2026)
   - [Meeting 3 - October 22, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-3-%E2%80%90-October-22,-2026)
   - [Meeting 4 - October 29, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-4-%E2%80%90-October-29,-2026)
+  - [Meeting 5 - November 6, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-5-%E2%80%90-November-6,-2026)
 - Sprints
   - [Sprint 1 - October 12-18, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-1-%E2%80%90-October-12%E2%80%9018,-2026)
   - [Sprint 2 - October 19-25, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Sprint-2-%E2%80%90-October-19%E2%80%9025,-2026)

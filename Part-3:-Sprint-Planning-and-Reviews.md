@@ -7,3 +7,4 @@ We have kept a record of our sprints below. Each sprint begins on Monday, and en
 
 ### Meetings
 - [Meeting 4 - October 29, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-4-%E2%80%90-October-29,-2026)
+- [Meeting 5 - November 6, 2026](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Meeting-5-%E2%80%90-November-6,-2026)
