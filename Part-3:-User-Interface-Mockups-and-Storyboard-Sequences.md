@@ -2,9 +2,10 @@ In this deliverable, we address [feedback on our storyboard](https://github.com/
 
 ## User Interface Mockups Updates
 
-**Change: 1**
+Feedback: **Users should not be allowed to register as an admin!**
 
-**Change: #**
+Action: **Added admin pin**
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png]]
 
 ## Storyboard Sequences Updates
 
