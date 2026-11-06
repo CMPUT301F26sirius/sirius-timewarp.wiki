@@ -5,7 +5,7 @@ In this deliverable, we address [feedback on our storyboard](https://github.com/
 Feedback: **Users should not be allowed to register as an admin!**
 
 Action: **Added admin pin**
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png]]
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/admin-pin.png" width="300">
 
 ## Storyboard Sequences Updates
 
