@@ -24,9 +24,9 @@ Action: **Permissions are handled appropriately in app**
 
 <hr>
 
-Feedback: **Booked and Booking might be confusing for users**
+Feedback: **"Booked and Booking might be confusing for users. Try “Reserved” and “Pending” or come up with something else with the team"**
 
-Action: **Addressed in app**
+Action: **Addressed in app. Mock below.**
 
 <img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part3/mockup/individual/booking.png" width="130">
 
@@ -40,7 +40,7 @@ Action: **Addressed in app. We use a composable to enforce consistent style.**
 
 Feedback: **“The dates of the stay aren’t explicitly stated at first glance on the reservation card"**
 
-Action: **"Dates of stay are highlighted in green on our present mock up, including month dates and the month. However, we will probably implement this differently in the actual app.**
+Action: **Dates of stay are highlighted in green on our present mock up, including month dates and the month. However, we will probably implement this differently in the actual app.**
 
 <hr>
 
