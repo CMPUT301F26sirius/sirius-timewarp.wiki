@@ -20,6 +20,27 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="7%">Completed</th>
     </tr>
     <tr>
+      <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/164">US 01.08.02</a></td>
+      <td>As an entrant, I want to add, update, or remove my profile image.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/165">US 01.13.02</a></td>
+      <td>As an entrant, I want to post a review for a campsite.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
+    </tr>
+    <tr>
+    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/166">US 01.14.01</a></td>
+      <td>As an entrant, I want to message the campsite owner for a reservation that I have.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/19">US 01.04.02</a></td>
       <td>As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.</td>
       <td>6</td>
@@ -215,6 +236,12 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="10%">Risk Level</th>
       <th width="7%">Completed</th>
     </tr>
+    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/167">US 02.04.08</a></td>
+      <td>As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
+    </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34">US 02.01.01</a></td>
       <td>As a campsite owner, I want to register my campsite with the app.</td>
@@ -396,6 +423,18 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="10%">Story Points</th>
       <th width="10%">Risk Level</th>
       <th width="7%">Completed</th>
+    </tr>
+    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168">US 03.09.01</a></td>
+      <td>As an admin, I want to remove campsite ratings that violate app policy.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
+    </tr>
+    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169">US 03.10.01</a></td>
+      <td>As an admin, I want to remove campsite reviews that violate app policy.</td>
+      <td>TBD</td>
+      <td>TBD</td>
+      <td>-</td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66">US 03.11.01</a></td>
