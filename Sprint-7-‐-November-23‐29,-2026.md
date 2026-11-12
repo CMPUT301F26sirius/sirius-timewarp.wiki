@@ -1,0 +1,63 @@
+## Sprint 7 - November 23-29, 2026
+
+### User Story Delegation
+This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are reliant on one another. Assignees will be added and removed from issues as necessary.
+
+- Graeme: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+- Hammad: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+- Muhammad: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+- Robert: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+- Vlad: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+- Eric: Description (
+  [](),
+  [](),
+  [](),
+  [](),
+  [](),
+) _(Estimated Time: # hours)_
+
+### Questions For Meeting
+  - `N/A`
+
+### Sprint Retrospective
+- What went well?
+  - `N/A`
+- What could be improved?
+  - C`N/A`
+### Sprint Review
+- Work Completed:
+  - `N/A`
+- Work Not Completed:
+  - `N/A`
+- System State:
+  - `N/A`
