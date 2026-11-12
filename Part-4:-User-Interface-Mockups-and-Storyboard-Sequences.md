@@ -1,4 +1,4 @@
-In this deliverable, we address [feedback on our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/82) and [feedback on our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/81). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we address the feedback, bullet by bullet, for screens which have to be tweaked.
+In this deliverable, we address [feedback on our storyboard]() and [feedback on our ui mock ups](). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we address the feedback, bullet by bullet, for screens which have to be tweaked.
 
 ## User Interface Mockups Updates
 
