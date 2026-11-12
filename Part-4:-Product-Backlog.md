@@ -424,13 +424,15 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="10%">Risk Level</th>
       <th width="7%">Completed</th>
     </tr>
-    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168">US 03.09.01</a></td>
+    <tr>
+      <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168">US 03.09.01</a></td>
       <td>As an admin, I want to remove campsite ratings that violate app policy.</td>
       <td>TBD</td>
       <td>TBD</td>
       <td>-</td>
     </tr>
-    <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169">US 03.10.01</a></td>
+    <tr>
+      <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169">US 03.10.01</a></td>
       <td>As an admin, I want to remove campsite reviews that violate app policy.</td>
       <td>TBD</td>
       <td>TBD</td>
