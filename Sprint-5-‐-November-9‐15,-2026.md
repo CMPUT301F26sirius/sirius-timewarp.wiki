@@ -3,45 +3,18 @@
 ### User Story Delegation
 This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are reliant on one another. Assignees will be added and removed from issues as necessary.
 
-- Graeme: Update Mock Ups & Storyboards To Include New User Stories, Update Product Backlog, Refactor Codebase (
-  [US 02.05.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/47),
-  [US 03.11.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66),
-) _(Estimated Time: 24 hours)_
-- Hammad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
-- Muhammad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
-- Robert: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
-- Vlad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
-- Eric: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Graeme: `N/A`
+) _(Estimated Time: `N/A` hours)_
+- Hammad: `N/A`
+) _(Estimated Time: `N/A` hours)_
+- Muhammad: `N/A`
+) _(Estimated Time: `N/A` hours)_
+- Robert: `N/A`
+) _(Estimated Time: `N/A` hours)_
+- Vlad: `N/A`
+) _(Estimated Time: `N/A` hours)_
+- Eric: `N/A`
+) _(Estimated Time: `N/A` hours)_
 
 ### Questions For Meeting
   - `N/A`
@@ -50,7 +23,7 @@ This is a rough outline for user story delegation this week. We expect there to 
 - What went well?
   - `N/A`
 - What could be improved?
-  - C`N/A`
+  - `N/A`
 ### Sprint Review
 - Work Completed:
   - `N/A`
