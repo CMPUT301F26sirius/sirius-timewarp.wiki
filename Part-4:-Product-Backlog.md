@@ -1,10 +1,8 @@
-# REORDER ME
-
 To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there.
 
 ## Product Backlog
 
-This page contains all of the user stories sorted by Release Target (Earliest), Risk Level (Highest) and Story Points (Descending). Changes to requirements, risk, points and target will remain up to date in the linked issues. Major revisions will be will be available in subsequent project deliverables. User stories are split by user type (Entrant, Admin, Campsite Owner)
+This page contains all of the user stories sorted by Risk Level (Highest) and Story Points (Descending). Changes to requirements, risk, points and target will remain up to date in the linked issues. Major revisions will be will be available in subsequent project deliverables. User stories are split by user type (Entrant, Admin, Campsite Owner)
 
 We assigned the Risk Level (High-Low) based on the likeliness of incompletion, and calculated the Story Points based on an average of our team members interpretation (1-7). We then debated and refined the Story Points and Risk Levels where appropriate. We also came to a consensus on the target release target for each user story (Half-Way or Final) and ensured that more than half were projected for our Half-Way checkpoint. This assessment is not final, and we expect Story Points, Risk Level and Target Releases to change as the project progresses.
 
