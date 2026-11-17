@@ -36,12 +36,12 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
 ) _(Estimated Time: # hours)_
 - Eric: Description (
+  [User Story: US 02.04.06](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/45),
+  [User Story: US 02.09.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/53),
+  [User Story: US 02.10.01 ](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/54),
+  [User Story: US 02.10.02](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/55),
   [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 20 hours)_
 
 ### Questions For Meeting
   - `N/A`
