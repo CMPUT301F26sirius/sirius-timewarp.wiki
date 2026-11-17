@@ -6,6 +6,7 @@ This is a rough outline for user story delegation this week. We expect there to 
 - Graeme: Update Mock Ups & Storyboards To Include New User Stories, Update Product Backlog, Refactor Codebase (
   [US 02.05.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/47),
   [US 03.11.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66),
+  [US 02.04.08](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/167), 
 ) _(Estimated Time: 24 hours)_
 - Hammad: Description (
   [](),
