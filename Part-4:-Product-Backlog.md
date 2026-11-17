@@ -1,3 +1,5 @@
+# REORDER ME
+
 To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there.
 
 ## Product Backlog
@@ -22,22 +24,22 @@ To see a comprehensive view of deliverable and the status of user stories, view 
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/164">US 01.08.02</a></td>
       <td>As an entrant, I want to add, update, or remove my profile image.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>3</td>
+      <td>Low</td>
       <td>-</td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/165">US 01.13.02</a></td>
       <td>As an entrant, I want to post a review for a campsite.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>4</td>
+      <td>Medium</td>
       <td>-</td>
     </tr>
     <tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/166">US 01.14.01</a></td>
       <td>As an entrant, I want to message the campsite owner for a reservation that I have.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>5</td>
+      <td>High</td>
       <td>-</td>
     </tr>
     <tr>
@@ -238,8 +240,8 @@ To see a comprehensive view of deliverable and the status of user stories, view 
     </tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/167">US 02.04.08</a></td>
       <td>As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>7</td>
+      <td>High</td>
       <td>-</td>
     </tr>
     <tr>
@@ -427,15 +429,15 @@ To see a comprehensive view of deliverable and the status of user stories, view 
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168">US 03.09.01</a></td>
       <td>As an admin, I want to remove campsite ratings that violate app policy.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>2</td>
+      <td>Low</td>
       <td>-</td>
     </tr>
     <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169">US 03.10.01</a></td>
       <td>As an admin, I want to remove campsite reviews that violate app policy.</td>
-      <td>TBD</td>
-      <td>TBD</td>
+      <td>2</td>
+      <td>Low</td>
       <td>-</td>
     </tr>
     <tr>
