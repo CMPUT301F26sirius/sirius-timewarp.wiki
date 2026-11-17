@@ -3,7 +3,7 @@
 ### User Story Delegation
 This is a rough outline for user story delegation this week. We expect there to be collaboration and overlap with these user stories, since they are reliant on one another. Assignees will be added and removed from issues as necessary.
 
-- Graeme: DUpdate Mock Ups & Storyboards To Include New User Stories, Update Product Backlog, Refactor Codebase (
+- Graeme: Update Mock Ups & Storyboards To Include New User Stories, Update Product Backlog, Refactor Codebase (
   [US 02.05.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/47),
   [US 03.11.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66),
 ) _(Estimated Time: 24 hours)_
