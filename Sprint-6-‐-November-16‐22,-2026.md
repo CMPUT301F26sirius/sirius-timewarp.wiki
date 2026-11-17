@@ -8,13 +8,12 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 03.11.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66),
   [US 02.04.08](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/167), 
 ) _(Estimated Time: 24 hours)_
-- Hammad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Hammad: Add, Update, Remove Profile Picture, Owner View Past Reservations, Owner View Active Reservations, Delete Profile(
+  [US 01.08.02 - Add, Update, Remove Profile Picture](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/164),
+  [User Story: US 02.07.02 - Owner View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/50),
+  [User Story: US 02.07.01 - Owner View Active Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/49),
+  [User Story: US 01.08.01 - Delete Profile](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/28)
+) _(Estimated Time: 25 hours)_
 - Muhammad: Description (
   [](),
   [](),
