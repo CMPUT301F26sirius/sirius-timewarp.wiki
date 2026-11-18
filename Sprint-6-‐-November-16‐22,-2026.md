@@ -29,13 +29,13 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   [](),
 ) _(Estimated Time: # hours)_
-- Vlad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Vlad: Finishing Edit Screen form last time.  (
+  [US 02.01.03 - Update Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36),
+  [US 02.11.01 - Campsite Read Rules And Policy](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/56),
+  [US 02.07.03 - Owner View Cancelled Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/51) ,
+  [US 02.06.01 - Owner See Booked Dates](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/48),
+)
+) _(Estimated Time: 20 hours)_
 - Eric: Description (
   [User Story: US 02.04.06](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/45),
   [User Story: US 02.09.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/53),
