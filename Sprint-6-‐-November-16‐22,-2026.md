@@ -14,13 +14,14 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 02.07.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/49),
   [US 01.08.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/28)
 ) _(Estimated Time: 25 hours)_
-- Muhammad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Muhammad: Rate Campsite, Review Campsite, Remove Registered Campsites, Remove User Profiles, Remove Images, Admin View All Notifications ( 
+  [US 01.13.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/33),
+  [US 01.13.02](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/165),
+  [US 03.01.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/58),
+  [US 03.02.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/59),
+  [US 03.03.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/60),
+  [US 03.08.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/65)
+) _(Estimated Time: 26 hours)_
 - Robert: Description (
   [](),
   [](),
