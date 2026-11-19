@@ -22,17 +22,16 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 03.03.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/60),
   [US 03.08.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/65)
 ) _(Estimated Time: 26 hours)_
-- Robert: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Robert: Decline and reject reservations, lottery won/lost notifications (
+  [US 01.04.03](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/20),
+  [US 01.03.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/16),
+  [US 01.03.02](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/17),
+  [US 02.08.01](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/52)
+) _(Estimated Time: 24 hours)_
 - Vlad: Finishing Edit Screen form last time.  (
   [US 02.01.03 - Update Campsite Details](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36),
   [US 02.11.01 - Campsite Read Rules And Policy](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/56),
-  [US 02.07.03 - Owner View Cancelled Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/51) ,
+  [US 02.07.03 - Owner View Cancelled Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/51),
   [US 02.06.01 - Owner See Booked Dates](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/48),
 )
 ) _(Estimated Time: 20 hours)_
