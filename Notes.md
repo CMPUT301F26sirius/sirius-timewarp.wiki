@@ -1,3 +1,23 @@
+**From campsite details**
+User Story: US 03.01.01 - Remove Registered Campsites
+User Story: US 03.07.01 - Remove Violating Campsite Owners
+User Story: US 03.10.01 - Remove Campsite Reviews
+User Story: US 03.09.01 - Remove Campsite Ratings
+- Access from campsite details screen.
+- Button to delete campsite
+
+**From alerts tab**
+User Story: US 03.05.01 - Admin Browse Profiles
+- View in Admin tab
+- User Story: US 03.02.01 - Remove User Profiles
+  - Delete from admin tab
+
+User Story: US 03.06.01 - Admin Browse Images
+- View in Admin tab
+- User Story: US 03.03.01 - Remove Images
+  - Delete from admin tab
+
+
 ### Graeme
 
 ### Hammad - Reminders for everyone:
