@@ -1,6 +1,6 @@
 ### From campsite details
 - Access from campsite details screen.
-- Button to delete campsite
+- Button to perform the delete actions.
   - User Story: US 03.01.01 - Remove Registered Campsites
   - User Story: US 03.07.01 - Remove Violating Campsite Owners
   - User Story: US 03.10.01 - Remove Campsite Reviews
