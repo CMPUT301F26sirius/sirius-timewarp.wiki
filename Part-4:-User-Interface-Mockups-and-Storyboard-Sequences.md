@@ -1,17 +1,15 @@
-In this deliverable, we address [feedback on our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/152) and [feedback on our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/151). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we address the feedback, bullet by bullet, for screens which have to be tweaked.
+In this deliverable, wd [update our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/156) and [update our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/157). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we only elaborate on what changed.
 
 ## User Interface Mockups Updates
 
-Feedback: **...**
-
-Action: **...**
+- Review interface
+- New Messaging Interface
+- Lottery Sharing Interface
+- Rating & Review delete options
 
 ## Storyboard Sequences Updates
 
-
-Feedback: **...**
-
-Action: **...**
+- Nothing significant
 
 ## AI Citation
 
