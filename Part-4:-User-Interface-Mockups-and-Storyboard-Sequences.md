@@ -2,7 +2,7 @@ In this deliverable, wd [update our storyboard](https://github.com/CMPUT301F26si
 
 ## User Interface Mockups Updates
 
-- Review interface
+- Review interface #165, #33
 - New Messaging Interface
 - Lottery Sharing Interface
 - Rating & Review delete options
