@@ -1,4 +1,4 @@
-To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there.
+To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there. This updated backlog includes the six new user stories introduced after part 3.
 
 ## Product Backlog
 
