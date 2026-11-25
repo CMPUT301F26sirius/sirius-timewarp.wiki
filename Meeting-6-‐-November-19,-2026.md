@@ -9,4 +9,4 @@
 - [x] Robert
 
 ### Takeaways
-- ``
+- Demo went well. Split up work.
