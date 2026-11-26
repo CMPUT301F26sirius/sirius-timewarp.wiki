@@ -17,13 +17,16 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   [](),
 ) _(Estimated Time: # hours)_
-- Muhammad: Description (
-  [](),
-  [](),
-  [](),
-  [](),
-  [](),
-) _(Estimated Time: # hours)_
+- Muhammad: Remove Registered Campsites, Remove User Profiles, Remove Images, Admin Browse Profiles, Admin Browse Images, Remove Violating Campsite Owners, Remove Campsite Ratings, Remove Campsite Reviews, (
+  [US 03.01.01 - Remove Registered Campsites](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/58),
+  [US 03.02.01 - Remove User Profiles](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/59),
+  [US 03.03.01 - Remove Images](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/60),
+  [US 03.05.01 - Admin Browse Profiles](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/62),
+  [US 03.06.01 - Admin Browse Images](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/63),
+  [US 03.07.01 - Remove Violating Campsite Owners](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/64),
+  [US 03.09.01 - Remove Campsite Ratings](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168),
+  [US 03.10.01 - Remove Campsite Reviews](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169),
+) _(Estimated Time: 30 hours)_
 - Robert: Description (
   [](),
   [](),
