@@ -2,10 +2,13 @@ In this deliverable, wd [update our storyboard](https://github.com/CMPUT301F26si
 
 ## User Interface Mockups Updates
 
+Most Notable:
 - Review interface #165, #33
 - New Messaging Interface
 - Lottery Sharing Interface
-- Rating & Review delete options
+- Rating & Review user UI & admin delete options
+- Split Alerts Into Messages & Notifications
+- Log now has Images, Profiles, Messages
 
 ## Storyboard Sequences Updates
 
