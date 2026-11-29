@@ -60,8 +60,8 @@ This is a rough outline for user story delegation this week. We expect there to 
   - `N/A`
 ### Sprint Review
 - Work Completed:
-  - `N/A`
+  - All user stories completed.
 - Work Not Completed:
-  - `N/A`
+  - Some deliverables, should be addressed before end of sprint.
 - System State:
-  - `N/A`
+  - Checking tests.
