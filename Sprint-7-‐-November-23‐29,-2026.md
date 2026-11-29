@@ -33,8 +33,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   [](),
 ) _(Estimated Time: # hours)_
-- Vlad: (
-  
+- Vlad: Add campsite Rules and Policy, Owner (
   [US 02.11.01 - Campsite Read Rules And Policy](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/56),
   [US 02.07.03 - Owner View Cancelled Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/51),
   [US 02.06.01 - Owner See Booked Dates](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/48),
