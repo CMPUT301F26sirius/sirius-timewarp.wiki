@@ -57,7 +57,7 @@ This is a rough outline for user story delegation this week. We expect there to 
 - What went well?
   - `N/A`
 - What could be improved?
-  - C`N/A`
+  - `N/A`
 ### Sprint Review
 - Work Completed:
   - `N/A`
