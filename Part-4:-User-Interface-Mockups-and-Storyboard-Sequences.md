@@ -1,18 +1,22 @@
-In this deliverable, wd [update our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/156) and [update our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/157). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) again, we only elaborate on what changed.
+In this deliverable, we [update our storyboard](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/156) and [update our ui mock ups](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/157). Instead of uploading our [whole mock up](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences), we only elaborate on what changed. In this part, most changes were not done in mock-ups ahead of time. Therefore, we use this deliverable as an opportunity to review what changed from our initial mock ups to our final submission.
 
 ## User Interface Mockups Updates
 
-Most Notable:
-- Review interface #165, #33
-- New Messaging Interface
-- Lottery Sharing Interface
+Most Notable Changes:
+- Addition of review interface #165, #33
+- Refactored Messaging Interface
+- Refactored Notification Interface
+- New Lottery Sharing Interface
 - Rating & Review user UI & admin delete options
 - Split Alerts Into Messages & Notifications
 - Log now has Images, Profiles, Messages
+- Fully refactored admin log instead of moderate
+- Form for creating lotteries changed
 
 ## Storyboard Sequences Updates
 
-- Nothing significant
+Most Notable Changes:
+- Lottery form flow
 
 ## AI Citation
 
