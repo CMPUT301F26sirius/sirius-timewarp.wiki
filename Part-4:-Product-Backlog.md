@@ -1,4 +1,4 @@
-To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there. This updated backlog includes the six new user stories introduced after part 3.
+To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues?q=label%3A%22Released%3A+Halfway%22+OR+label%3A%22Released%3A+Final%22). The most up to date data can be found there. This updated backlog includes the six new user stories introduced after part 3. All user stories are complete.
 
 ## Product Backlog
 
@@ -24,19 +24,19 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/28">US 01.08.01</a></td>
       <td>As an entrant, I want to delete my profile.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
     <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/166">US 01.14.01</a></td>
       <td>As an entrant, I want to message the campsite owner for a reservation that I have.</td>
       <td>5</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/29">US 01.09.01</a></td>
       <td>As an entrant, I want to be identified by my device, so that I do not have to use a username and password.</td>
@@ -54,13 +54,13 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/165">US 01.13.02</a></td>
       <td>As an entrant, I want to post a review for a campsite.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/8">US 01.01.01</a></td>
       <td>As an entrant, I want to search for campsites.</td>
@@ -78,7 +78,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/32">US 01.12.01</a></td>
       <td>As an entrant, I want to view campsite details by scanning the promotional QR code.</td>
@@ -90,19 +90,19 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an entrant, I want to receive a notification when I win the campsite lottery.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/17">US 01.03.02</a></td>
       <td>As an entrant, I want to receive a notification when I lose the campsite lottery.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/33">US 01.13.01</a></td>
       <td>As an entrant, I want to give a rating for a campsite.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/15">US 01.02.02</a></td>
       <td>As an entrant, I want to leave the waiting list for a campsite lottery.</td>
@@ -126,7 +126,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an entrant, I want to add, update, or remove my profile image.</td>
       <td>3</td>
       <td>Low</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/9">US 01.01.02</a></td>
       <td>As an entrant, I want to filter campsites by location, date, and number of guests.</td>
@@ -207,48 +207,23 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="10%">Risk Level</th>
       <th width="7%">Completed</th>
     </tr>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
   <tr><td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/167">US 02.04.08</a></td>
       <td>As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period.</td>
       <td>7</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/47">US 02.05.01</a></td>
       <td>As a campsite owner, I want the system to automatically draw winners after the registration period ends.</td>
       <td>7</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/57">US 02.12.01</a></td>
       <td>As a campsite owner, I want to message a user who is reserving my campsite.</td>
       <td>7</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/34">US 02.01.01</a></td>
       <td>As a campsite owner, I want to register my campsite with the app.</td>
@@ -260,7 +235,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/40">US 02.04.01</a></td>
       <td>As a campsite owner, I want to list my campsite in a lottery for a certain period.</td>
@@ -272,7 +247,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to update my campsite lottery listing.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/41">US 02.04.02</a></td>
       <td>As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.</td>
@@ -284,13 +259,13 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to reject a reservation.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/36">US 02.01.03</a></td>
       <td>As a campsite owner, I want to update details about my campsite.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/43">US 02.04.04</a></td>
       <td>As a campsite owner, I want to set a booking period.</td>
@@ -302,7 +277,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/42">US 02.04.03</a></td>
       <td>As a campsite owner, I want to set a registration period.</td>
@@ -314,31 +289,31 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to view the currently booked dates for my campsite.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/49">US 02.07.01</a></td>
       <td>As a campsite owner, I want to view a list of active reservations.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/50">US 02.07.02</a></td>
       <td>As a campsite owner, I want to view a list of past reservations.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/51">US 02.07.03</a></td>
       <td>As a campsite owner, I want to view a list of cancelled reservations.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/55">US 02.10.02</a></td>
       <td>As a campsite owner, I want to view a list of all notifications I have sent.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/46">US 02.04.07</a></td>
       <td>As a campsite owner, I want to optionally set a capacity for my lottery waitlist.</td>
@@ -350,7 +325,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.</td>
       <td>3</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/38">US 02.02.01</a></td>
       <td>As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.</td>
@@ -380,7 +355,7 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.</td>
       <td>1</td>
       <td>Low</td>
-      <td>-</td>
+      <td>x</td>
     </tr></tbody>
 </table>
 
@@ -395,60 +370,48 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <th width="10%">Risk Level</th>
       <th width="7%">Completed</th>
     </tr>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
   <tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/62">US 03.05.01</a></td>
       <td>As an admin, I want to browse profiles.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/64">US 03.07.01</a></td>
       <td>As an admin, I want to remove campsite owners that violate app policy.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/67">US 03.12.01</a></td>
       <td>As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.</td>
       <td>6</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/66">US 03.11.01</a></td>
       <td>As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.</td>
       <td>3</td>
       <td>High</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/58">US 03.01.01</a></td>
       <td>As an admin, I want to remove registered campsites.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/59">US 03.02.01</a></td>
       <td>As an admin, I want to remove profiles.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/63">US 03.06.01</a></td>
       <td>As an admin, I want to browse uploaded images so I can remove them if necessary.</td>
       <td>5</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/61">US 03.04.01</a></td>
       <td>As an admin, I want to browse campsites.</td>
@@ -460,24 +423,24 @@ To see a comprehensive view of deliverable and the status of user stories, view 
       <td>As an admin, I want to review logs of all notifications.</td>
       <td>4</td>
       <td>Medium</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168">US 03.09.01</a></td>
       <td>As an admin, I want to remove campsite ratings that violate app policy.</td>
       <td>2</td>
       <td>Low</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169">US 03.10.01</a></td>
       <td>As an admin, I want to remove campsite reviews that violate app policy.</td>
       <td>2</td>
       <td>Low</td>
-      <td>-</td>
+      <td>x</td>
     </tr><tr>
       <td><a href="https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/60">US 03.03.01</a></td>
       <td>As an admin, I want to remove images.</td>
       <td>2</td>
       <td>Low</td>
-      <td>-</td>
+      <td>x</td>
     </tr></tbody>
 </table>
