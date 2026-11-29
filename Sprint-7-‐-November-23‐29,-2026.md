@@ -9,7 +9,7 @@ This is a rough outline for user story delegation this week. We expect there to 
   [](),
   [](),
   [](),
-) _(Estimated Time: # hours)_
+) _(Estimated Time: 25 hours)_
 - Hammad: Owner view Cancelled, Past, Active Reservations, Delete Profile (
   [US 02.07.01 - Owner View Active Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/49),
   [US 02.07.02 - Owner View Past Reservations](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/50),
