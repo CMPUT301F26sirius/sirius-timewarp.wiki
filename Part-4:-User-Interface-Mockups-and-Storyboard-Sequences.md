@@ -2,7 +2,6 @@ In this deliverable, we [update our storyboard](https://github.com/CMPUT301F26si
 
 ## User Interface Mockups Updates
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part2/storyboards/story6-Owner manage reservations and alerts.png]]
 
 Most Notable Changes:
 - Addition of review interface #165, #33
