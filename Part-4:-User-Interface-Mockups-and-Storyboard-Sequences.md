@@ -30,6 +30,12 @@ updated Join Lottery Flow: Now matches the flow, that active and waitlist joins 
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Join-Lottery.png]]
 
+
+## UI/Mockups updates
+
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/create_lottery.png" alt="Create lottery screen" width="180">
+<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/edit_lottery.png" alt="Edit lottery screen" width="180">
+
 ## AI Citation
 
 Figma's AI model was accessed on October 19th to generate the basis of the UI-Mockup, with the following prompts:
