@@ -34,7 +34,7 @@ This repository hosts and documents the campsite reservation application we are 
 
 ## Project Deliverables
 - Part 1
-  - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/doc/team.txt)
+  - [team.txt](https://github.com/CMPUT301F26sirius/sirius-timewarp/blob/main/docs/team.txt)
 - Part 2
   - [Product Backlog](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-Product-Backlog)
   - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
