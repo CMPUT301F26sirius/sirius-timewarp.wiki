@@ -36,128 +36,73 @@ Added Review Campsite Flow: Now shows review flow via campsite:
 ## UI/Mockups updates
 ### Lottery creation and editing
 
-**Start a lottery.** The Lotteries screen has a Create lottery button above the Entered and Booking tabs, giving owners a direct way to start the form.
+The initial Create Lottery and Edit Lottery mockups put campsite selection, dates, winner count, and waitlist capacity on one long form. In Part 4, both flows use two steps. The owner first selects the campsites, then sets the winner count, waitlist capacity, and date ranges. Each period has a single date-range control. The edit flow opens with the lottery’s existing selections and settings filled in.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/create_lottery.png|width=180px]]
-
-**Choose campsites.** The first step uses checkboxes so an owner can include multiple campsites in one lottery. The button is disabled until a campsite is selected.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/create_lottery_mult_camps.png|width=180px]]
-
-**Complete the lottery form.** The second step collects the winner count, waitlist capacity, and separate date ranges for registration and booking.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/create_lottery_mult_camps2.png|width=180px]]
 
-**Edit campsite selection.** The edit flow highlights the campsite already included in the lottery and shows checkboxes for the other available campsites.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/edit_lottery.png|width=180px]]
-
-**Review existing lottery settings.** The second editing step loads the current winner count, waitlist capacity, registration dates, and booking dates before the owner saves their changes.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/edit_lottery2.png|width=180px]]
 
-### Lottery participation and sharing
+### Lottery details and waitlist status
 
-**Lottery details and management.** The details screen groups registration dates, booking dates, winner count, waitlist usage, and included campsites. It also provides entry points for editing, viewing the waitlist, and inviting editors.
+The initial Lottery Details mockup showed start dates, end dates, winner count, and capacity in separate field-style boxes. Part 4 condenses them into a summary and shows waitlist usage as a count against capacity. Joining now leads to an explicit “You're on the waitlist” message and a Leave waitlist button. The booking-period screenshot shows a disabled Booking period action. On the management view, the inline entrant list from the mockup becomes a separate View Waitlist action.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/lottery_details.png|width=180px]]
-
-**Join a lottery.** When entry is available, applicants can use the Join lottery button directly from the details screen.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/join_lottery.png|width=180px]]
-
-**Leave the waitlist.** After joining, the screen shows the applicant's waitlist status, updates the waitlist count, and changes the primary action to Leave waitlist.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/leave_lottery.png|width=180px]]
-
-**Booking-period state.** Once the lottery reaches its booking period, the details screen shows a disabled Booking period button where the entry action normally appears.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/lottery_detaills2.png|width=180px]]
 
-**Share editing access.** The Lottery Invite screen lists eligible campsite owners and admins, with controls to invite an editor or revoke existing access.
+### Lottery editor access
+
+The initial owner mockup showed an Edit lottery button on the details screen. Part 4 adds an Invite editors action that opens a dedicated screen for granting or revoking editing access for campsite owners and admins.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/lottery_invite.png|width=180px]]
 
-### Messages and notifications
+### Messages
 
-**Separate navigation tabs.** The Browse screen shows Messages and Notifications as separate destinations in the bottom navigation.
+The initial mockup grouped Messages and Notifications under one Alerts tab. Part 4 gives each a separate bottom navigation tab. The Messages screen groups direct messages by conversation and previews the latest message, with a `You:` prefix for outgoing replies. Opening a conversation shows the conversation history and a reply field.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/message.png|width=180px]]
-
-**Messages inbox.** The dedicated Messages screen groups direct messages by conversation and shows the latest message in each conversation card.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/messages.png|width=180px]]
-
-**Conversation previews.** The inbox uses a `You:` prefix when the latest message was sent by the signed-in user, so users can tell at a glance who replied last.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/message_screenshot2.png|width=180px]]
-
-**Direct message thread.** Opening a conversation shows incoming and outgoing messages on opposite sides, with a reply field and Send button at the bottom.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/message_screenshot3.png|width=180px]]
 
-**Dedicated notifications screen.** Notifications appear in their own list, with the message, sender, and recipient shown on each card.
+### Notifications
+
+The initial Alerts mockup already planned received, sent, and admin-wide views. In Part 4, those views appear on the dedicated Notifications screen as Incoming, Outgoing, and All Notifications, depending on the user's role. The cards shown in Part 4 present the message, sender, and recipient in a simpler layout.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/notification.png|width=180px]]
-
-**Admin notification filters.** The admin view adds an All Notifications option alongside Incoming and Outgoing.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/notification2.png|width=180px]]
-
-**Outgoing notification view.** The Outgoing filter lets users switch from notifications they received to notifications they sent.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/notification3.png|width=180px]]
 
-### Admin log and moderation
+### Admin log, profiles, and images
 
-**Admin Log.** The redesigned Log groups moderation tools into Profiles, Images, and Messages tabs.
+The initial design put Users and Images in Moderation and the message log in Alerts. Part 4 brings Profiles, Images, and Messages together under Log. Profile cards show each user's role and open a details dialog with the Delete Account action. Image moderation expands from removing images individually to selecting multiple uploads and deleting them as a batch.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_log.png|width=180px]]
-
-**Messages tab in the Log.** The Messages tab is accessible from the same screen as the Profiles and Images tabs.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_log_messages.png|width=180px]]
-
-**Browse profiles.** The Profiles tab displays user cards with role labels so admins can identify entrants, campsite owners, and admins.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_profiles.png|width=180px]]
 
-**Open profile details.** Selecting a user opens a dialog with their profile information and a Delete Account action.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_profiles2.png|width=180px]]
-
-**Review the account before deleting.** The profile dialog keeps the selected user's details visible alongside the Delete Account and Close controls.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_confirm.png|width=180px]]
-
-**Delete multiple images.** The Images tab lets admins select uploads and shows the number selected on the bulk-delete button. Each entry identifies its uploader.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_images.png|width=180px]]
 
-**Moderate a campsite or its owner.** Campsite details give admins separate actions for removing the campsite and removing the campsite owner.
+### Campsite, rating, and review moderation
+
+The initial admin Campsite Details mockup showed a Remove Campsite button. Part 4 adds a separate Remove Campsite Owner action and a confirmation dialog explaining what happens to the owner's campsites and related records. The original user mockup showed a star-rating dialog. The Part 4 admin screenshots show a Reviews section with written feedback, separate controls for removing reviews and ratings, and a permanent-deletion confirmation.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_remove_campsiteORowner.png|width=180px]]
-
-**Confirm owner removal.** The confirmation dialog explains that removing an owner also deletes their campsites and associated records, and gives the admin a chance to cancel.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_remove_campsiteORowner2.png|width=180px]]
-
-**Moderate ratings and reviews.** The Reviews section gives admins separate Remove review and Remove rating controls on a campsite review card.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_campsite%26review.png|width=180px]]
-
-**Confirm rating and review deletion.** The confirmation dialog tells the admin that the rating and review will be permanently deleted before they choose Cancel or Delete.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/admin_delete_campsite%26review2.png|width=180px]]
 
 ### Account and profile
 
-**Manage Account.** The account screen groups notification preferences, the user-type selector, and separate Update profile and Delete profile actions.
+The initial Manage Account mockup included a notification preference and actions to update or delete a profile. Part 4 adds a User Type selector and displays the current notification setting as Notifications: On. The profile form keeps the original contact fields and photo control, adds character counts, and expands the displayed interest choices from Camping and Browsing to include Hiking and Other.
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/update_profile.png|width=180px]]
-
-**Edit profile details.** The Update Profile screen brings name, email, phone, profile photo, and interests into one form, with character counts beneath the text fields.
-
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/update_profile2.png|width=180px]]
 
 ## AI Citation
