@@ -30,14 +30,15 @@ This is a rough outline for user story delegation this week. We expect there to 
   [US 03.09.01 - Remove Campsite Ratings](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/168),
   [US 03.10.01 - Remove Campsite Reviews](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/169),
 ) _(Estimated Time: 30 hours)_
-- Robert: Reservations: Reject, Decline, Cancel, Make, Choose Dates, Notify, See Available Dates, See Booked Dates, etc (
-  [US 01.05.01 - Reservation Confirmation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/21),
-  [US 02.08.01 - Reject Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/52),
-  [US 01.04.03 - Decline Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/20),
-  [US 02.06.01 - Owner See Booked Dates](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/48),
-  [US 02.10.01 - Send Waitlisted Entrants A Notification](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/54),
+- Robert: Available dates & campsite choice when booking, Decline/Reject reservations, Owner see booked dates, Notify waitlisted entrants, Reservation details buttons (
   [US 01.04.01 - See Available Dates While Booking](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/18),
   [US 01.04.02 - Let Entrant Choose Campsite & Date](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/19),
+  [US 01.04.03 - Decline Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/20),
+  [US 02.08.01 - Reject Reservation](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/52),
+  [US 02.06.01 - Owner See Booked Dates](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/48),
+  [US 02.10.01 - Send Waitlisted Entrants A Notification](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/54),
+  [Add missing buttons to reservation screen](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/212),
+) _(Estimated Time: 30 hours)_
 ) _(Estimated Time: 30 hours)_
 - Vlad: Add campsite Rules and Policy, Owner (
   [US 02.11.01 - Campsite Read Rules And Policy](https://github.com/CMPUT301F26sirius/sirius-timewarp/issues/56),
