@@ -20,15 +20,17 @@ Most Notable Changes:
 - Lottery form flow
 Updated Create Lottery Flow: Now matches the flows in which you can create and edit lottery in the app:
 
-[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Create-Edit-Lottery.pdf)
+[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.pdf)
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Create-Edit-Lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.png]]
 
-updated Join Lottery Flow: Now matches the flow, that active and waitlist joins flows are identical:
+Updated Join Lottery Flow: Now matches the flow, that active and waitlist joins flows are identical:
 
-[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Join-Lottery.pdf)
+Added Review Campsite Flow: Now shows review flow via campsite:
 
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Join-Lottery.png]]
+[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.pdf)
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.png]]
 
 
 ## UI/Mockups updates
