@@ -2,7 +2,6 @@ In this deliverable, we [update our storyboard](https://github.com/CMPUT301F26si
 
 ## User Interface Mockups Updates
 
-
 Most Notable Changes:
 - Addition of review interface #165, #33
 - Refactored Messaging Interface
@@ -14,26 +13,6 @@ Most Notable Changes:
 - Fully refactored admin log instead of moderate
 - Form for creating lotteries changed
 
-## Storyboard Sequences Updates
-
-Most Notable Changes:
-- Lottery form flow
-Updated Create Lottery Flow: Now matches the flows in which you can create and edit lottery in the app:
-
-[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.pdf)
-
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.png]]
-
-Updated Join Lottery Flow: Now matches the flow, that active and waitlist joins flows are identical:
-
-Added Review Campsite Flow: Now shows review flow via campsite:
-
-[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.pdf)
-
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.png]]
-
-
-## UI/Mockups updates
 ### Lottery creation and editing
 
 The initial Create Lottery and Edit Lottery mockups put campsite selection, dates, winner count, and waitlist capacity on one long form. In Part 4, both flows use two steps. The owner first selects the campsites, then sets the winner count, waitlist capacity, and date ranges. Each period has a single date-range control. The edit flow opens with the lottery’s existing selections and settings filled in.
@@ -104,6 +83,24 @@ The initial Manage Account mockup included a notification preference and actions
 
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/update_profile.png|width=180px]]
 [[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/update_profile2.png|width=180px]]
+
+## Storyboard Sequences Updates
+
+Most Notable Changes:
+- Lottery form flow
+Updated Create Lottery Flow: Now matches the flows in which you can create and edit lottery in the app:
+
+[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.pdf)
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Lottery-Form.png]]
+
+Updated Join Lottery Flow: Now matches the flow, that active and waitlist joins flows are identical:
+
+Added Review Campsite Flow: Now shows review flow via campsite:
+
+[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.pdf)
+
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboard/Updated-Entrant-Browse.png]]
 
 ## AI Citation
 
