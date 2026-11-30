@@ -32,9 +32,9 @@ updated Join Lottery Flow: Now matches the flow, that active and waitlist joins 
 
 
 ## UI/Mockups updates
-[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_campsite.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_images.png]]
 
-
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_images.png]]
 
 ## AI Citation
 
