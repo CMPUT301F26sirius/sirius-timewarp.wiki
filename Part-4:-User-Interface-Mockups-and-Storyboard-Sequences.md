@@ -32,9 +32,36 @@ updated Join Lottery Flow: Now matches the flow, that active and waitlist joins 
 
 
 ## UI/Mockups updates
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_campsite%26review.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_campsite%26review2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_confirm.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_images.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_profiles.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_delete_profiles2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_log_messages.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_log.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_remove_campsiteORowner.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/admin_remove_campsiteORowner2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/create_lottery_mult_camps.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/create_lottery_mult_camps2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/create_lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/edit_lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/edit_lottery2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/join_lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/leave_lottery.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/lottery_detaills2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/lottery_details.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/lottery_invite.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/message_screenshot2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/message_screenshot3.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/message.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/messages.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/notification.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/notification2.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/notification3.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/update_profile.png]]
+[[https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/update_profile2.png]]
 
-<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/create_lottery.png" alt="Create lottery screen" width="180">
-<img src="https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/edit_lottery.png" alt="Edit lottery screen" width="180">
 
 ## AI Citation
 
