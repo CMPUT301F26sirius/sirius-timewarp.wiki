@@ -107,6 +107,12 @@ The initial Manage Account mockup included a notification preference and actions
 
 ## AI Citation
 
+**ChatGPT (OpenAI), November 30, 2026.** We used ChatGPT to compare the original Part 2 mockups and storyboards with our Part 4 app screenshots, draft descriptions of the major interface changes, and format the image links for the GitHub wiki.
+
+**Prompt used**
+
+> compare relatable screens from initial mock up and describe major changes for my screenshots
+
 Figma's AI model was accessed on October 19th to generate the basis of the UI-Mockup, with the following prompts:
 
 *1. Campsite booking app. Tree possible users: user , campsite owner, admin. Log in with the device no usernam or password. Future logins authenticate the device. Search campsite, add ,delete, etc. Rating*
