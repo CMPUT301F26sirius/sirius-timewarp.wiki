@@ -19,9 +19,9 @@ Most Notable Changes:
 Most Notable Changes:
 - Lottery form flow
 
-[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboards/Updated-Create-Edit-Lottery)
+[Updated-Create-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboards/Updated-Create-Edit-Lottery.pdf)
 
-[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboards/Updated-Join-Lottery)
+[Updated-Join-Lottery](https://github.com/CMPUT301F26sirius/sirius-timewarp/wiki/media/part4/storyboards/Updated-Join-Lottery.pdf)
 
 ## AI Citation
 
